@@ -1,0 +1,35 @@
+{
+  "importedAt": "2026-07-15T13:50:09.851Z",
+  "sourceRoot": "Configured by POINCARE_RESEARCH_ROOT (not recorded)",
+  "policy": "Read-only import from the established Morgan–Tian research dataset.",
+  "assets": [
+    {
+      "from": "architecture/coarse_graph.json",
+      "to": "coarse_graph.json"
+    },
+    {
+      "from": "architecture/medium_modules.json",
+      "to": "medium_modules.json"
+    },
+    {
+      "from": "architecture/fine_statement_module_map.json",
+      "to": "fine_statement_module_map.json"
+    },
+    {
+      "from": "architecture/fine/M01.json",
+      "to": "fine/M01.json"
+    },
+    {
+      "from": "architecture/fine/M02.json",
+      "to": "fine/M02.json"
+    },
+    {
+      "from": "mathlib/M01.json",
+      "to": "mathlib/M01.json"
+    },
+    {
+      "from": "mathlib/M02.json",
+      "to": "mathlib/M02.json"
+    }
+  ]
+}

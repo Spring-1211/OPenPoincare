@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "title": "Morgan-Tian Poincare proof architecture — coarse graph",
+    "version": "0.1.0",
+    "status": "first_pass_source_anchored",
+    "edge_direction": "prerequisite_to_dependent",
+    "scope": "Proof route in Morgan-Tian, from background through Corollary 0.2(a)",
+    "separation_policy": "This hand-maintained graph is independent of the generated source-order graph and its changing node count.",
+    "source": {
+      "book": "John Morgan and Gang Tian, Ricci Flow and the Poincare Conjecture",
+      "edition": "Clay Mathematics Monographs 3 (2007)",
+      "local_pdf": "[Clay mathematics monographs 3] John Morgan, Gang Tian - Ricci Flow and the Poi(2).pdf"
+    }
+  },
+  "nodes": [
+    {
+      "id": "C00",
+      "name": "Poincare conjecture",
+      "name_zh": "庞加莱猜想",
+      "kind": "final_theorem",
+      "statement": "Every closed, smooth, simply connected 3-manifold is diffeomorphic to S^3.",
+      "role": "Root theorem of the backward proof view.",
+      "book_anchors": ["Introduction, printed p. ix", "Corollary 0.2(a), printed p. x, PDF p. 11"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C01",
+      "name": "Morgan-Tian classification theorem",
+      "name_zh": "Morgan–Tian 分类定理（定理 0.1）",
+      "kind": "major_theorem",
+      "statement": "A closed connected 3-manifold with fundamental group a free product of finite and infinite cyclic groups is a connected sum of spherical space-forms and S^2-bundles over S^1.",
+      "role": "The classification result from which Poincare follows immediately in the simply connected case.",
+      "book_anchors": ["Theorem 0.1, printed p. x, PDF p. 11", "Corollary 0.2, printed p. x, PDF p. 11"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C02",
+      "name": "Topological reconstruction from surgery history",
+      "name_zh": "从手术历史重建初始流形",
+      "kind": "assembly_argument",
+      "statement": "Finite extinction plus the controlled topological changes at surgery reconstruct the initial manifold as the connected sum listed in Theorem 0.1.",
+      "role": "Combines Theorems 0.3 and 0.4 into Theorem 0.1.",
+      "book_anchors": ["Introduction §1, deduction of Theorem 0.1, printed p. xiii, PDF p. 14", "Corollary 0.5, printed pp. xiii–xiv"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C03",
+      "name": "Long-time Ricci flow with surgery",
+      "name_zh": "带手术 Ricci 流的长期存在（定理 0.3）",
+      "kind": "major_theorem",
+      "statement": "For the allowed closed Riemannian 3-manifolds, a controlled Ricci flow with surgery exists for all positive time, with discrete surgery times and specified topological changes.",
+      "role": "Analytic and geometric engine controlling the evolution and its topological changes.",
+      "book_anchors": ["Theorem 0.3, printed p. xii, PDF p. 13", "Chapters 1–17 and Appendix", "End of Chapter 17"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C04",
+      "name": "Finite-time extinction",
+      "name_zh": "有限时间消灭（定理 0.4）",
+      "kind": "major_theorem",
+      "statement": "Under the target fundamental-group hypothesis, the Ricci flow with surgery becomes extinct after finite time.",
+      "role": "Turns the evolving geometric process into a finite topological decomposition.",
+      "book_anchors": ["Theorem 0.4, printed p. xiii, PDF p. 14", "Chapters 18–19"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C05",
+      "name": "Riemannian and Ricci-flow foundations",
+      "name_zh": "黎曼几何与 Ricci 流基础",
+      "kind": "foundation_block",
+      "statement": "Curvature, comparison geometry, Ricci-flow local theory, maximum principles, estimates, and compactness.",
+      "role": "Common analytic language and compactness machinery for all later arguments.",
+      "book_anchors": ["Part 1, Chapters 1–5, book pp. 3–102", "Introduction §§2–3"],
+      "dependency_basis": "book_structure_and_argument"
+    },
+    {
+      "id": "C06",
+      "name": "Reduced geometry and monotonicity",
+      "name_zh": "约化几何与单调性",
+      "kind": "perelman_block",
+      "statement": "L-length, reduced length, reduced volume, and their differential and monotonicity properties.",
+      "role": "Provides the quantitative tool used to prove non-collapsing.",
+      "book_anchors": ["Chapters 6–7, book pp. 105–168", "Introduction §4.1"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C07",
+      "name": "Non-collapsing",
+      "name_zh": "非坍缩理论",
+      "kind": "perelman_block",
+      "statement": "Establishes kappa-non-collapsing for the relevant compact and generalized Ricci flows.",
+      "role": "Converts curvature control into injectivity/compactness control and enables blow-up limits.",
+      "book_anchors": ["Chapter 8, book pp. 169–178", "Introduction §4.2"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C08",
+      "name": "Ancient kappa-solutions",
+      "name_zh": "古老 κ-解的结构与紧致性",
+      "kind": "singularity_model_block",
+      "statement": "Develops asymptotic solitons, compactness, and qualitative classification of 3-dimensional kappa-solutions.",
+      "role": "Supplies universal models for high-curvature regions.",
+      "book_anchors": ["Chapter 9, book pp. 179–244", "Theorem 0.8, Introduction §4.3"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C09",
+      "name": "Canonical-neighborhood and blow-up theory",
+      "name_zh": "典范邻域与爆破极限理论",
+      "kind": "singularity_analysis_block",
+      "statement": "Bounded curvature at bounded distance and geometric limits force high-curvature points into controlled neck/cap models.",
+      "role": "Identifies where surgery can be performed and controls nearby geometry.",
+      "book_anchors": ["Chapters 10–11, book pp. 245–292", "Introduction §§4.3 and 6"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C10",
+      "name": "Standard solution",
+      "name_zh": "标准解",
+      "kind": "surgery_model_block",
+      "statement": "Constructs and controls the standard Ricci flow used as the cap inserted during surgery.",
+      "role": "Provides the geometric replacement model at a cut neck.",
+      "book_anchors": ["Chapter 12, book pp. 293–328", "Introduction §5.1"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C11",
+      "name": "Surgery construction and topological control",
+      "name_zh": "手术构造及其拓扑控制",
+      "kind": "surgery_block",
+      "statement": "Defines surgery on delta-necks, surgery spacetime, controlled flows, and the connected-sum effect of each surgery.",
+      "role": "Implements the cut-and-cap step while recording the exact topological change.",
+      "book_anchors": ["Chapters 13–15, book pp. 331–366", "Introduction §§5.2–5.5"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C12",
+      "name": "Inductive non-collapsing through surgery",
+      "name_zh": "跨手术的归纳非坍缩",
+      "kind": "surgery_control_block",
+      "statement": "Propagates non-collapsing estimates through successive surgery times.",
+      "role": "Preserves the compactness input needed to repeat canonical-neighborhood analysis.",
+      "book_anchors": ["Chapter 16, book pp. 367–394", "Introduction §6"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C13",
+      "name": "Continuation and non-accumulation of surgery",
+      "name_zh": "手术流延拓与手术时刻不聚集",
+      "kind": "surgery_control_block",
+      "statement": "Re-establishes canonical neighborhoods after surgery and proves that surgery times do not accumulate.",
+      "role": "Closes the induction yielding a flow for all positive time.",
+      "book_anchors": ["Chapter 17, book pp. 395–412", "Introduction §6"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C14",
+      "name": "Extinction of components with nontrivial pi_2",
+      "name_zh": "含非平凡 π₂ 分支的消灭",
+      "kind": "extinction_block",
+      "statement": "Uses a width-type quantity for nontrivial 2-spheres and its evolution across flow and surgery.",
+      "role": "First branch of the finite-extinction argument.",
+      "book_anchors": ["Chapter 18 §§1–2, book pp. 415–428", "Introduction §7"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C15",
+      "name": "Extinction of components with nontrivial pi_3",
+      "name_zh": "含非平凡 π₃ 分支的消灭",
+      "kind": "extinction_block",
+      "statement": "Uses families of spheres, curve shortening, ramp solutions, and area estimates to force finite extinction.",
+      "role": "Second branch completing the finite-extinction argument.",
+      "book_anchors": ["Chapter 18 §§3–4 and Chapter 19, book pp. 429–496", "Introduction §7"],
+      "dependency_basis": "explicit_in_book"
+    },
+    {
+      "id": "C16",
+      "name": "Three-manifold topology and group reduction",
+      "name_zh": "三维流形拓扑与基本群约化",
+      "kind": "topology_block",
+      "statement": "Prime/connected-sum decomposition, sphere-theorem consequences, van Kampen arguments, and elimination of non-spherical summands under simple connectivity.",
+      "role": "Translates surgery history and the group hypothesis into the final diffeomorphism classification.",
+      "book_anchors": ["Introduction, proof of Corollary 0.5, printed pp. xiii–xiv", "Appendix, book pp. 497–514"],
+      "dependency_basis": "explicit_in_book_and_architectural_decomposition"
+    }
+  ],
+  "edges": [
+    {"from": "C01", "to": "C00", "reason": "Corollary 0.2(a) specializes Theorem 0.1 to the trivial fundamental group.", "basis": "explicit_in_book"},
+    {"from": "C02", "to": "C01", "reason": "The reconstruction argument is the proof of Theorem 0.1 from Theorems 0.3 and 0.4.", "basis": "explicit_in_book"},
+    {"from": "C03", "to": "C02", "reason": "Theorem 0.3 supplies the controlled sequence of surgery topological changes.", "basis": "explicit_in_book"},
+    {"from": "C04", "to": "C02", "reason": "Theorem 0.4 makes that sequence finite by extinction.", "basis": "explicit_in_book"},
+    {"from": "C16", "to": "C02", "reason": "Connected-sum and group-theoretic facts identify the surviving and discarded pieces.", "basis": "explicit_in_book"},
+    {"from": "C05", "to": "C06", "reason": "Reduced geometry is formulated and estimated on Ricci-flow and Riemannian foundations.", "basis": "architectural"},
+    {"from": "C06", "to": "C07", "reason": "Reduced-volume monotonicity is the fundamental tool for non-collapsing.", "basis": "explicit_in_book"},
+    {"from": "C05", "to": "C07", "reason": "Curvature, volume, distance, and compactness estimates are additional inputs to non-collapsing.", "basis": "architectural"},
+    {"from": "C07", "to": "C08", "reason": "Non-collapsing is essential for taking compact blow-up limits of ancient solutions.", "basis": "explicit_in_book"},
+    {"from": "C05", "to": "C08", "reason": "Hamilton compactness, maximum principles, and curvature estimates underpin kappa-solution analysis.", "basis": "architectural"},
+    {"from": "C08", "to": "C09", "reason": "Kappa-solutions provide the model canonical neighborhoods in high-curvature blow-up limits.", "basis": "explicit_in_book"},
+    {"from": "C07", "to": "C09", "reason": "Non-collapsing allows the blow-up sequences used in canonical-neighborhood arguments.", "basis": "explicit_in_book"},
+    {"from": "C05", "to": "C10", "reason": "Existence, uniqueness, curvature control, and symmetry arguments construct the standard solution.", "basis": "architectural"},
+    {"from": "C09", "to": "C11", "reason": "Canonical necks identify controlled cut locations.", "basis": "explicit_in_book"},
+    {"from": "C10", "to": "C11", "reason": "The standard solution supplies the cap glued in after cutting a neck.", "basis": "explicit_in_book"},
+    {"from": "C11", "to": "C12", "reason": "The inductive non-collapsing theorem is proved for the surgery process just defined.", "basis": "architectural"},
+    {"from": "C06", "to": "C12", "reason": "Reduced length and volume are adapted to control minimizing paths across surgery.", "basis": "explicit_in_book"},
+    {"from": "C12", "to": "C13", "reason": "Propagated non-collapsing is an input to renewed canonical-neighborhood control.", "basis": "explicit_in_book"},
+    {"from": "C09", "to": "C13", "reason": "Canonical-neighborhood analysis is reapplied at each continuation stage.", "basis": "explicit_in_book"},
+    {"from": "C10", "to": "C13", "reason": "Standard-solution control handles limits near prior surgery caps.", "basis": "explicit_in_book"},
+    {"from": "C11", "to": "C13", "reason": "The controlled surgery construction is the induction step being continued.", "basis": "architectural"},
+    {"from": "C13", "to": "C03", "reason": "Continuation plus non-accumulation completes Theorem 0.3.", "basis": "explicit_in_book"},
+    {"from": "C03", "to": "C14", "reason": "The extinction quantities are followed along the globally defined surgery flow.", "basis": "explicit_in_book"},
+    {"from": "C03", "to": "C15", "reason": "The second extinction branch also runs on the surgery flow from Theorem 0.3.", "basis": "explicit_in_book"},
+    {"from": "C16", "to": "C14", "reason": "Prime decomposition and pi_2 information split the first extinction case.", "basis": "explicit_in_book"},
+    {"from": "C14", "to": "C15", "reason": "After pi_2 becomes trivial, the group hypothesis implies that each remaining component has finite fundamental group and hence nontrivial pi_3.", "basis": "explicit_in_book"},
+    {"from": "C16", "to": "C15", "reason": "Prime decomposition and the group hypothesis turn the pi_2 conclusion into the finite-fundamental-group/nontrivial-pi_3 case.", "basis": "explicit_in_book"},
+    {"from": "C15", "to": "C04", "reason": "This eliminates the remaining nontrivial pi_3 components and completes finite extinction.", "basis": "explicit_in_book"}
+  ]
+}

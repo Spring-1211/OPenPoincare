@@ -1,0 +1,62 @@
+{
+  "module": "M02",
+  "module_name": "Comparison, volume, and injectivity",
+  "mathlib_commit": "fa97836994f0cf44850c4335da2a1df47b51f38f",
+  "audit_status": "source_verified_not_lean_checked",
+  "audit_method": [
+    "git ls-tree at the pinned commit",
+    "case-insensitive git grep over the full Mathlib tree",
+    "inspection of the complete pinned Mathlib.Geometry.Manifold.Riemannian subtree"
+  ],
+  "findings": [
+    {"topic":"Riemannian metric distance and path length","status":"available","references":[{"module":"Mathlib.Geometry.Manifold.Riemannian.Basic","declarations":["EMetricSpace.ofRiemannianMetric","riemannianEDist"]},{"module":"Mathlib.Geometry.Manifold.Riemannian.PathELength","declarations":["riemannianEDist_le_pathELength","riemannianEDist_triangle"]}],"verification":"source_verified","note":"Metric and path-length foundations exist, but not geodesic minimizers or completeness theory."},
+    {"topic":"weak Laplacian and distribution calculus on Riemannian manifolds","status":"foundations_only","references":[],"verification":"source_absence_search","searched_terms":["laplacian","Hessian","weak maximum principle"],"note":"General integration/distribution infrastructure exists elsewhere, but no Laplace-Beltrami/Hessian layer was found in the manifold/Riemannian tree."},
+    {"topic":"model sn_k and ct_k functions","status":"adaptable","references":[],"verification":"source_verified_components_only","note":"Real elementary functions and ODE infrastructure can support these definitions, but the comparison-geometry model functions are not packaged."},
+    {"topic":"sectional-curvature and Toponogov comparison","status":"upstream_needed","references":[],"verification":"source_absence_search","searched_terms":["Toponogov","sectional curvature","Laplacian comparison"],"note":"Neither the curvature API nor the comparison theorems were found."},
+    {"topic":"Ricci and Bishop-Gromov volume comparison","status":"upstream_needed","references":[],"verification":"source_absence_search","searched_terms":["Bishop-Gromov","Riemannian volume","volume form"],"note":"Inner-product-space volume forms exist, but no Riemannian volume measure or Bishop-Gromov theorem was found."},
+    {"topic":"injectivity-radius and local non-collapsing estimates","status":"upstream_needed","references":[],"verification":"source_absence_search","searched_terms":["injectivity radius"],"note":"The injectivity-radius definition and Cheeger-type local estimates are absent."},
+    {"topic":"rays, lines, and Busemann functions","status":"upstream_needed","references":[],"verification":"source_absence_search","searched_terms":["Busemann","Hopf-Rinow"],"note":"The metric exists but no Riemannian rays/lines/Busemann framework was found."},
+    {"topic":"soul theorem and convex exhaustion","status":"upstream_needed","references":[],"verification":"source_absence_search","searched_terms":["soul theorem"],"note":"No nonnegative-curvature soul theory was found."},
+    {"topic":"ends of manifolds","status":"upstream_needed","references":[],"verification":"source_absence_search","searched_terms":["ends of"],"note":"Mathlib contains ends of simple graphs, not ends of topological manifolds as used here."},
+    {"topic":"Cheeger-Gromoll splitting and weak maximum principle","status":"upstream_needed","references":[],"verification":"source_absence_search","searched_terms":["splitting theorem","weak maximum principle"],"note":"No Busemann/Bochner splitting chain or weak elliptic maximum principle was found."}
+  ],
+  "statement_alignment": [
+    {"label":"Exercise 1.28","status":"upstream_needed","references":[],"reason":"No Laplacian comparison theorem for distance functions was found."},
+    {"label":"Remark 1.29","status":"foundations_only","references":[],"reason":"General weak-analysis primitives exist, but the Riemannian Laplacian and its integration-by-parts interface are missing."},
+    {"label":"Definition 1.30","status":"adaptable","references":[],"reason":"The definition can be built from existing real elementary functions and ODE primitives, but has no packaged comparison-geometry declaration."},
+    {"label":"Theorem 1.31","status":"upstream_needed","references":[],"reason":"No sectional-curvature comparison theorem was found."},
+    {"label":"Lemma 1.32","status":"upstream_needed","references":[],"reason":"The result depends on absent exp, conjugate-point, and curvature-comparison APIs."},
+    {"label":"Theorem 1.33","status":"upstream_needed","references":[],"reason":"No Ricci radial comparison theorem was found."},
+    {"label":"Theorem 1.34","status":"upstream_needed","references":[],"reason":"No Riemannian volume measure or Bishop-Gromov theorem was found."},
+    {"label":"Proposition 1.35","status":"upstream_needed","references":[],"reason":"No injectivity-radius/local-volume estimate was found."},
+    {"label":"Theorem 1.36","status":"upstream_needed","references":[],"reason":"No volume-to-injectivity converse estimate was found."},
+    {"label":"Lemma 2.1","status":"upstream_needed","references":[],"reason":"No Hopf-Rinow/ray/line existence package was found."},
+    {"label":"Definition 2.2","status":"upstream_needed","references":[],"reason":"No Busemann-function definition on Riemannian manifolds was found."},
+    {"label":"Proposition 2.3","status":"upstream_needed","references":[],"reason":"No Busemann superharmonicity theorem was found."},
+    {"label":"Theorem 2.4","status":"upstream_needed","references":[],"reason":"No Toponogov comparison theorem was found."},
+    {"label":"Corollary 2.5","status":"upstream_needed","references":[],"reason":"The result depends on the absent Toponogov comparison layer."},
+    {"label":"Corollary 2.6","status":"upstream_needed","references":[],"reason":"The result depends on the absent Toponogov comparison layer."},
+    {"label":"Theorem 2.7","status":"upstream_needed","references":[],"reason":"No soul theorem or convex-exhaustion framework was found."},
+    {"label":"Remark 2.8","status":"upstream_needed","references":[],"reason":"The positive-curvature specialization depends on the absent soul theorem."},
+    {"label":"Lemma 2.9","status":"upstream_needed","references":[],"reason":"No long-geodesic angle comparison result was found."},
+    {"label":"Corollary 2.10","status":"upstream_needed","references":[],"reason":"No distance critical-point/isotopy result for open manifolds was found."},
+    {"label":"Corollary 2.11","status":"upstream_needed","references":[],"reason":"No positive-curvature end-topology theorem was found."},
+    {"label":"Definition 2.12","status":"upstream_needed","references":[],"reason":"Ends of topological manifolds are not represented by the graph-end declarations found in Mathlib."},
+    {"label":"Theorem 2.13","status":"upstream_needed","references":[],"reason":"No two-ended nonnegative-Ricci splitting theorem was found."},
+    {"label":"Lemma 2.14","status":"upstream_needed","references":[],"reason":"No Cheeger-Gromoll splitting theorem was found."},
+    {"label":"Theorem 2.15","status":"upstream_needed","references":[],"reason":"No weak Laplace-Beltrami maximum principle was found."}
+  ],
+  "statement_alignment_summary": {
+    "available": 0,
+    "adaptable": 1,
+    "foundations_only": 1,
+    "upstream_needed": 22,
+    "project_local": 0,
+    "research_frontier": 0,
+    "source_statement_count": 24
+  },
+  "summary": {
+    "assessment":"M02 has metric/path-length foundations only. The curvature, geodesic, Riemannian-volume, weak-Laplacian, comparison, soul, ends, and splitting layers required by the module are not present at the pinned commit.",
+    "highest_leverage_upstream_sequence":["Levi-Civita and curvature","geodesics/exp/completeness","Riemannian volume and Laplacian","Jacobi/index-form comparison","Bishop-Gromov and Busemann","splitting and soul theory"]
+  }
+}
