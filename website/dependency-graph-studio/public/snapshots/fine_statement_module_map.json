@@ -1,0 +1,5475 @@
+{
+  "metadata": {
+    "status": "pass",
+    "statement_count": 683,
+    "mapping_policy": "Map numbered statements by the latest section start not after their PDF page; flag every section-boundary page for manual review.",
+    "manual_override_count": 25,
+    "boundary_review_count": 0
+  },
+  "mappings": [
+    {
+      "label": "Theorem 0.1",
+      "unit": "introduction",
+      "pdfPage": 11,
+      "module": "M33",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Corollary 0.2",
+      "unit": "introduction",
+      "pdfPage": 11,
+      "module": "M33",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Theorem 0.3",
+      "unit": "introduction",
+      "pdfPage": 13,
+      "module": "M21",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Theorem 0.4",
+      "unit": "introduction",
+      "pdfPage": 14,
+      "module": "M34",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Corollary 0.5",
+      "unit": "introduction",
+      "pdfPage": 14,
+      "module": "M35",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Remark 0.6",
+      "unit": "introduction",
+      "pdfPage": 15,
+      "module": "M32",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Theorem 0.7",
+      "unit": "introduction",
+      "pdfPage": 25,
+      "module": "M07",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Theorem 0.8",
+      "unit": "introduction",
+      "pdfPage": 30,
+      "module": "M13",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Definition 1.1",
+      "unit": "ch01",
+      "pdfPage": 46,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Riemannian metrics and the Levi-Civita connection"
+    },
+    {
+      "label": "Theorem 1.2",
+      "unit": "ch01",
+      "pdfPage": 46,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Riemannian metrics and the Levi-Civita connection"
+    },
+    {
+      "label": "Lemma 1.3",
+      "unit": "ch01",
+      "pdfPage": 47,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Riemannian metrics and the Levi-Civita connection"
+    },
+    {
+      "label": "Definition 1.4",
+      "unit": "ch01",
+      "pdfPage": 48,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Claim 1.5",
+      "unit": "ch01",
+      "pdfPage": 49,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Definition 1.6",
+      "unit": "ch01",
+      "pdfPage": 49,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Definition 1.7",
+      "unit": "ch01",
+      "pdfPage": 50,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Definition 1.8",
+      "unit": "ch01",
+      "pdfPage": 50,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Lemma 1.9",
+      "unit": "ch01",
+      "pdfPage": 51,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Lemma 1.10",
+      "unit": "ch01",
+      "pdfPage": 51,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Theorem 1.11",
+      "unit": "ch01",
+      "pdfPage": 51,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Definition 1.12",
+      "unit": "ch01",
+      "pdfPage": 52,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Example 1.13",
+      "unit": "ch01",
+      "pdfPage": 52,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Definition 1.14",
+      "unit": "ch01",
+      "pdfPage": 52,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Curvature of a Riemannian manifold"
+    },
+    {
+      "label": "Proposition 1.15",
+      "unit": "ch01",
+      "pdfPage": 53,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Corollary 1.16",
+      "unit": "ch01",
+      "pdfPage": 53,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Definition 1.17",
+      "unit": "ch01",
+      "pdfPage": 53,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Theorem 1.18",
+      "unit": "ch01",
+      "pdfPage": 54,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Definition 1.19",
+      "unit": "ch01",
+      "pdfPage": 56,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Proposition 1.20",
+      "unit": "ch01",
+      "pdfPage": 56,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Claim 1.21",
+      "unit": "ch01",
+      "pdfPage": 56,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Definition 1.22",
+      "unit": "ch01",
+      "pdfPage": 57,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Corollary 1.23",
+      "unit": "ch01",
+      "pdfPage": 58,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Definition 1.24",
+      "unit": "ch01",
+      "pdfPage": 58,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Proposition 1.25",
+      "unit": "ch01",
+      "pdfPage": 58,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Definition 1.26",
+      "unit": "ch01",
+      "pdfPage": 58,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Geodesics and the exponential map"
+    },
+    {
+      "label": "Lemma 1.27",
+      "unit": "ch01",
+      "pdfPage": 59,
+      "module": "M01",
+      "method": "section_page_range",
+      "section": "Computations in Gaussian normal coordinates"
+    },
+    {
+      "label": "Exercise 1.28",
+      "unit": "ch01",
+      "pdfPage": 60,
+      "module": "M02",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Remark 1.29",
+      "unit": "ch01",
+      "pdfPage": 60,
+      "module": "M02",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Definition 1.30",
+      "unit": "ch01",
+      "pdfPage": 61,
+      "module": "M02",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Theorem 1.31",
+      "unit": "ch01",
+      "pdfPage": 61,
+      "module": "M02",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Lemma 1.32",
+      "unit": "ch01",
+      "pdfPage": 62,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Local volume and the injectivity radius"
+    },
+    {
+      "label": "Theorem 1.33",
+      "unit": "ch01",
+      "pdfPage": 62,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Local volume and the injectivity radius"
+    },
+    {
+      "label": "Theorem 1.34",
+      "unit": "ch01",
+      "pdfPage": 62,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Local volume and the injectivity radius"
+    },
+    {
+      "label": "Proposition 1.35",
+      "unit": "ch01",
+      "pdfPage": 62,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Local volume and the injectivity radius"
+    },
+    {
+      "label": "Theorem 1.36",
+      "unit": "ch01",
+      "pdfPage": 63,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Local volume and the injectivity radius"
+    },
+    {
+      "label": "Lemma 2.1",
+      "unit": "ch02",
+      "pdfPage": 65,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Busemann functions"
+    },
+    {
+      "label": "Definition 2.2",
+      "unit": "ch02",
+      "pdfPage": 65,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Busemann functions"
+    },
+    {
+      "label": "Proposition 2.3",
+      "unit": "ch02",
+      "pdfPage": 65,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Busemann functions"
+    },
+    {
+      "label": "Theorem 2.4",
+      "unit": "ch02",
+      "pdfPage": 66,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Comparison results in non-negative curvature"
+    },
+    {
+      "label": "Corollary 2.5",
+      "unit": "ch02",
+      "pdfPage": 66,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Comparison results in non-negative curvature"
+    },
+    {
+      "label": "Corollary 2.6",
+      "unit": "ch02",
+      "pdfPage": 67,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "The soul theorem"
+    },
+    {
+      "label": "Theorem 2.7",
+      "unit": "ch02",
+      "pdfPage": 68,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "The soul theorem"
+    },
+    {
+      "label": "Remark 2.8",
+      "unit": "ch02",
+      "pdfPage": 68,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "The soul theorem"
+    },
+    {
+      "label": "Lemma 2.9",
+      "unit": "ch02",
+      "pdfPage": 68,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "The soul theorem"
+    },
+    {
+      "label": "Corollary 2.10",
+      "unit": "ch02",
+      "pdfPage": 69,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "The soul theorem"
+    },
+    {
+      "label": "Corollary 2.11",
+      "unit": "ch02",
+      "pdfPage": 70,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Ends of a manifold"
+    },
+    {
+      "label": "Definition 2.12",
+      "unit": "ch02",
+      "pdfPage": 70,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "Ends of a manifold"
+    },
+    {
+      "label": "Theorem 2.13",
+      "unit": "ch02",
+      "pdfPage": 71,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "The splitting theorem"
+    },
+    {
+      "label": "Lemma 2.14",
+      "unit": "ch02",
+      "pdfPage": 71,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "The splitting theorem"
+    },
+    {
+      "label": "Theorem 2.15",
+      "unit": "ch02",
+      "pdfPage": 72,
+      "module": "M02",
+      "method": "section_page_range",
+      "section": "The splitting theorem"
+    },
+    {
+      "label": "Definition 2.16",
+      "unit": "ch02",
+      "pdfPage": 73,
+      "module": "M03",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Remark 2.17",
+      "unit": "ch02",
+      "pdfPage": 73,
+      "module": "M03",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Definition 2.18",
+      "unit": "ch02",
+      "pdfPage": 74,
+      "module": "M03",
+      "method": "section_page_range",
+      "section": "epsilon-necks"
+    },
+    {
+      "label": "Proposition 2.19",
+      "unit": "ch02",
+      "pdfPage": 74,
+      "module": "M03",
+      "method": "section_page_range",
+      "section": "epsilon-necks"
+    },
+    {
+      "label": "Lemma 2.20",
+      "unit": "ch02",
+      "pdfPage": 74,
+      "module": "M03",
+      "method": "section_page_range",
+      "section": "epsilon-necks"
+    },
+    {
+      "label": "Corollary 2.21",
+      "unit": "ch02",
+      "pdfPage": 75,
+      "module": "M03",
+      "method": "section_page_range",
+      "section": "epsilon-necks"
+    },
+    {
+      "label": "Lemma 2.22",
+      "unit": "ch02",
+      "pdfPage": 76,
+      "module": "M03",
+      "method": "section_page_range",
+      "section": "Forward difference quotients"
+    },
+    {
+      "label": "Proposition 2.23",
+      "unit": "ch02",
+      "pdfPage": 76,
+      "module": "M03",
+      "method": "section_page_range",
+      "section": "Forward difference quotients"
+    },
+    {
+      "label": "Definition 3.1",
+      "unit": "ch03",
+      "pdfPage": 78,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "The definition of Ricci flow"
+    },
+    {
+      "label": "Definition 3.2",
+      "unit": "ch03",
+      "pdfPage": 78,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "The definition of Ricci flow"
+    },
+    {
+      "label": "Example 3.3",
+      "unit": "ch03",
+      "pdfPage": 79,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Some exact solutions to the Ricci flow"
+    },
+    {
+      "label": "Example 3.4",
+      "unit": "ch03",
+      "pdfPage": 79,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Some exact solutions to the Ricci flow"
+    },
+    {
+      "label": "Example 3.5",
+      "unit": "ch03",
+      "pdfPage": 79,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Some exact solutions to the Ricci flow"
+    },
+    {
+      "label": "Definition 3.6",
+      "unit": "ch03",
+      "pdfPage": 80,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Some exact solutions to the Ricci flow"
+    },
+    {
+      "label": "Claim 3.7",
+      "unit": "ch03",
+      "pdfPage": 81,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Some exact solutions to the Ricci flow"
+    },
+    {
+      "label": "Definition 3.8",
+      "unit": "ch03",
+      "pdfPage": 81,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Some exact solutions to the Ricci flow"
+    },
+    {
+      "label": "Proposition 3.9",
+      "unit": "ch03",
+      "pdfPage": 81,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Some exact solutions to the Ricci flow"
+    },
+    {
+      "label": "Definition 3.10",
+      "unit": "ch03",
+      "pdfPage": 82,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Local existence and uniqueness"
+    },
+    {
+      "label": "Theorem 3.11",
+      "unit": "ch03",
+      "pdfPage": 82,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Local existence and uniqueness"
+    },
+    {
+      "label": "Proposition 3.12",
+      "unit": "ch03",
+      "pdfPage": 83,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Local existence and uniqueness"
+    },
+    {
+      "label": "Theorem 3.13",
+      "unit": "ch03",
+      "pdfPage": 84,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Evolution of curvatures"
+    },
+    {
+      "label": "Lemma 3.14",
+      "unit": "ch03",
+      "pdfPage": 84,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Evolution of curvatures"
+    },
+    {
+      "label": "Lemma 3.15",
+      "unit": "ch03",
+      "pdfPage": 85,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Curvature evolution in an evolving orthonormal frame"
+    },
+    {
+      "label": "Claim 3.16",
+      "unit": "ch03",
+      "pdfPage": 85,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Curvature evolution in an evolving orthonormal frame"
+    },
+    {
+      "label": "Corollary 3.17",
+      "unit": "ch03",
+      "pdfPage": 86,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Curvature evolution in an evolving orthonormal frame"
+    },
+    {
+      "label": "Lemma 3.18",
+      "unit": "ch03",
+      "pdfPage": 86,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Curvature evolution in an evolving orthonormal frame"
+    },
+    {
+      "label": "Proposition 3.19",
+      "unit": "ch03",
+      "pdfPage": 87,
+      "module": "M04",
+      "method": "section_page_range",
+      "section": "Curvature evolution in an evolving orthonormal frame"
+    },
+    {
+      "label": "Remark 3.20",
+      "unit": "ch03",
+      "pdfPage": 88,
+      "module": "M04",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Proposition 3.21",
+      "unit": "ch03",
+      "pdfPage": 88,
+      "module": "M05",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Remark 3.22",
+      "unit": "ch03",
+      "pdfPage": 89,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Variation of distance under Ricci flow"
+    },
+    {
+      "label": "Claim 3.23",
+      "unit": "ch03",
+      "pdfPage": 89,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Variation of distance under Ricci flow"
+    },
+    {
+      "label": "Claim 3.24",
+      "unit": "ch03",
+      "pdfPage": 89,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Variation of distance under Ricci flow"
+    },
+    {
+      "label": "Corollary 3.25",
+      "unit": "ch03",
+      "pdfPage": 92,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Variation of distance under Ricci flow"
+    },
+    {
+      "label": "Corollary 3.26",
+      "unit": "ch03",
+      "pdfPage": 93,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Shi's derivative estimates"
+    },
+    {
+      "label": "Theorem 3.27",
+      "unit": "ch03",
+      "pdfPage": 93,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Shi's derivative estimates"
+    },
+    {
+      "label": "Theorem 3.28",
+      "unit": "ch03",
+      "pdfPage": 94,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Shi's derivative estimates"
+    },
+    {
+      "label": "Theorem 3.29",
+      "unit": "ch03",
+      "pdfPage": 94,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Shi's derivative estimates"
+    },
+    {
+      "label": "Remark 3.30",
+      "unit": "ch03",
+      "pdfPage": 95,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Shi's derivative estimates"
+    },
+    {
+      "label": "Corollary 3.31",
+      "unit": "ch03",
+      "pdfPage": 95,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Shi's derivative estimates"
+    },
+    {
+      "label": "Claim 3.32",
+      "unit": "ch03",
+      "pdfPage": 96,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Shi's derivative estimates"
+    },
+    {
+      "label": "Proposition 3.33",
+      "unit": "ch03",
+      "pdfPage": 96,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Shi's derivative estimates"
+    },
+    {
+      "label": "Definition 3.34",
+      "unit": "ch03",
+      "pdfPage": 102,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Generalized Ricci flows"
+    },
+    {
+      "label": "Definition 3.35",
+      "unit": "ch03",
+      "pdfPage": 103,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Generalized Ricci flows"
+    },
+    {
+      "label": "Definition 3.36",
+      "unit": "ch03",
+      "pdfPage": 103,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Generalized Ricci flows"
+    },
+    {
+      "label": "Remark 3.37",
+      "unit": "ch03",
+      "pdfPage": 103,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Generalized Ricci flows"
+    },
+    {
+      "label": "Definition 3.38",
+      "unit": "ch03",
+      "pdfPage": 104,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Generalized Ricci flows"
+    },
+    {
+      "label": "Definition 3.39",
+      "unit": "ch03",
+      "pdfPage": 104,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Generalized Ricci flows"
+    },
+    {
+      "label": "Definition 3.40",
+      "unit": "ch03",
+      "pdfPage": 104,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Generalized Ricci flows"
+    },
+    {
+      "label": "Definition 3.41",
+      "unit": "ch03",
+      "pdfPage": 104,
+      "module": "M05",
+      "method": "section_page_range",
+      "section": "Generalized Ricci flows"
+    },
+    {
+      "label": "Proposition 4.1",
+      "unit": "ch04",
+      "pdfPage": 107,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Maximum principle for scalar curvature"
+    },
+    {
+      "label": "Claim 4.2",
+      "unit": "ch04",
+      "pdfPage": 107,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Maximum principle for scalar curvature"
+    },
+    {
+      "label": "Claim 4.3",
+      "unit": "ch04",
+      "pdfPage": 107,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Maximum principle for scalar curvature"
+    },
+    {
+      "label": "Definition 4.4",
+      "unit": "ch04",
+      "pdfPage": 108,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The maximum principle for tensors"
+    },
+    {
+      "label": "Lemma 4.5",
+      "unit": "ch04",
+      "pdfPage": 108,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The maximum principle for tensors"
+    },
+    {
+      "label": "Definition 4.6",
+      "unit": "ch04",
+      "pdfPage": 108,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The maximum principle for tensors"
+    },
+    {
+      "label": "Theorem 4.7",
+      "unit": "ch04",
+      "pdfPage": 109,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The maximum principle for tensors"
+    },
+    {
+      "label": "Theorem 4.8",
+      "unit": "ch04",
+      "pdfPage": 109,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The maximum principle for tensors"
+    },
+    {
+      "label": "Theorem 4.9",
+      "unit": "ch04",
+      "pdfPage": 109,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The maximum principle for tensors"
+    },
+    {
+      "label": "Definition 4.10",
+      "unit": "ch04",
+      "pdfPage": 110,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Applications of the maximum principle"
+    },
+    {
+      "label": "Proposition 4.11",
+      "unit": "ch04",
+      "pdfPage": 110,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Applications of the maximum principle"
+    },
+    {
+      "label": "Proposition 4.12",
+      "unit": "ch04",
+      "pdfPage": 111,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Applications of the maximum principle"
+    },
+    {
+      "label": "Lemma 4.13",
+      "unit": "ch04",
+      "pdfPage": 111,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Applications of the maximum principle"
+    },
+    {
+      "label": "Corollary 4.14",
+      "unit": "ch04",
+      "pdfPage": 112,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The strong maximum principle for curvature"
+    },
+    {
+      "label": "Corollary 4.15",
+      "unit": "ch04",
+      "pdfPage": 112,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The strong maximum principle for curvature"
+    },
+    {
+      "label": "Theorem 4.16",
+      "unit": "ch04",
+      "pdfPage": 113,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The strong maximum principle for curvature"
+    },
+    {
+      "label": "Proposition 4.17",
+      "unit": "ch04",
+      "pdfPage": 113,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The strong maximum principle for curvature"
+    },
+    {
+      "label": "Theorem 4.18",
+      "unit": "ch04",
+      "pdfPage": 114,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The strong maximum principle for curvature"
+    },
+    {
+      "label": "Corollary 4.19",
+      "unit": "ch04",
+      "pdfPage": 114,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The strong maximum principle for curvature"
+    },
+    {
+      "label": "Corollary 4.20",
+      "unit": "ch04",
+      "pdfPage": 116,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The strong maximum principle for curvature"
+    },
+    {
+      "label": "Remark 4.21",
+      "unit": "ch04",
+      "pdfPage": 116,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The strong maximum principle for curvature"
+    },
+    {
+      "label": "Proposition 4.22",
+      "unit": "ch04",
+      "pdfPage": 117,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The strong maximum principle for curvature"
+    },
+    {
+      "label": "Theorem 4.23",
+      "unit": "ch04",
+      "pdfPage": 117,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "The strong maximum principle for curvature"
+    },
+    {
+      "label": "Theorem 4.24",
+      "unit": "ch04",
+      "pdfPage": 118,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Remark 4.25",
+      "unit": "ch04",
+      "pdfPage": 118,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Theorem 4.26",
+      "unit": "ch04",
+      "pdfPage": 119,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Remark 4.27",
+      "unit": "ch04",
+      "pdfPage": 119,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Claim 4.28",
+      "unit": "ch04",
+      "pdfPage": 120,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Claim 4.29",
+      "unit": "ch04",
+      "pdfPage": 120,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Claim 4.30",
+      "unit": "ch04",
+      "pdfPage": 121,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Claim 4.31",
+      "unit": "ch04",
+      "pdfPage": 121,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Theorem 4.32",
+      "unit": "ch04",
+      "pdfPage": 122,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Corollary 4.33",
+      "unit": "ch04",
+      "pdfPage": 123,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Definition 4.34",
+      "unit": "ch04",
+      "pdfPage": 123,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Theorem 4.35",
+      "unit": "ch04",
+      "pdfPage": 123,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Theorem 4.36",
+      "unit": "ch04",
+      "pdfPage": 124,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Theorem 4.37",
+      "unit": "ch04",
+      "pdfPage": 124,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Remark 4.38",
+      "unit": "ch04",
+      "pdfPage": 124,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Corollary 4.39",
+      "unit": "ch04",
+      "pdfPage": 124,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Theorem 4.40",
+      "unit": "ch04",
+      "pdfPage": 125,
+      "module": "M06",
+      "method": "section_page_range",
+      "section": "Pinching toward positive curvature"
+    },
+    {
+      "label": "Definition 5.1",
+      "unit": "ch05",
+      "pdfPage": 126,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Lemma 5.2",
+      "unit": "ch05",
+      "pdfPage": 126,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Definition 5.3",
+      "unit": "ch05",
+      "pdfPage": 127,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Remark 5.4",
+      "unit": "ch05",
+      "pdfPage": 127,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Lemma 5.5",
+      "unit": "ch05",
+      "pdfPage": 127,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Theorem 5.6",
+      "unit": "ch05",
+      "pdfPage": 128,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Lemma 5.7",
+      "unit": "ch05",
+      "pdfPage": 129,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Lemma 5.8",
+      "unit": "ch05",
+      "pdfPage": 131,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Theorem 5.9",
+      "unit": "ch05",
+      "pdfPage": 131,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Corollary 5.10",
+      "unit": "ch05",
+      "pdfPage": 131,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Theorem 5.11",
+      "unit": "ch05",
+      "pdfPage": 132,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Riemannian manifolds"
+    },
+    {
+      "label": "Definition 5.12",
+      "unit": "ch05",
+      "pdfPage": 133,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Ricci flows"
+    },
+    {
+      "label": "Definition 5.13",
+      "unit": "ch05",
+      "pdfPage": 133,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Ricci flows"
+    },
+    {
+      "label": "Proposition 5.14",
+      "unit": "ch05",
+      "pdfPage": 133,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Ricci flows"
+    },
+    {
+      "label": "Theorem 5.15",
+      "unit": "ch05",
+      "pdfPage": 134,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Geometric convergence of Ricci flows"
+    },
+    {
+      "label": "Corollary 5.16",
+      "unit": "ch05",
+      "pdfPage": 135,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Definition 5.17",
+      "unit": "ch05",
+      "pdfPage": 135,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Lemma 5.18",
+      "unit": "ch05",
+      "pdfPage": 136,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Definition 5.19",
+      "unit": "ch05",
+      "pdfPage": 136,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Example 5.20",
+      "unit": "ch05",
+      "pdfPage": 136,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Definition 5.21",
+      "unit": "ch05",
+      "pdfPage": 137,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Lemma 5.22",
+      "unit": "ch05",
+      "pdfPage": 137,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Lemma 5.23",
+      "unit": "ch05",
+      "pdfPage": 137,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Definition 5.24",
+      "unit": "ch05",
+      "pdfPage": 138,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Lemma 5.25",
+      "unit": "ch05",
+      "pdfPage": 138,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Example 5.26",
+      "unit": "ch05",
+      "pdfPage": 138,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Definition 5.27",
+      "unit": "ch05",
+      "pdfPage": 139,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Theorem 5.28",
+      "unit": "ch05",
+      "pdfPage": 139,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Definition 5.29",
+      "unit": "ch05",
+      "pdfPage": 139,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Claim 5.30",
+      "unit": "ch05",
+      "pdfPage": 139,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Proposition 5.31",
+      "unit": "ch05",
+      "pdfPage": 141,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Gromov-Hausdorff convergence"
+    },
+    {
+      "label": "Definition 5.32",
+      "unit": "ch05",
+      "pdfPage": 142,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Blow-up limits"
+    },
+    {
+      "label": "Theorem 5.33",
+      "unit": "ch05",
+      "pdfPage": 142,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Blow-up limits"
+    },
+    {
+      "label": "Corollary 5.34",
+      "unit": "ch05",
+      "pdfPage": 143,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Splitting limits at infinity"
+    },
+    {
+      "label": "Theorem 5.35",
+      "unit": "ch05",
+      "pdfPage": 143,
+      "module": "M07",
+      "method": "section_page_range",
+      "section": "Splitting limits at infinity"
+    },
+    {
+      "label": "Definition 6.1",
+      "unit": "ch06",
+      "pdfPage": 149,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Definition 6.2",
+      "unit": "ch06",
+      "pdfPage": 149,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Example 6.3",
+      "unit": "ch06",
+      "pdfPage": 149,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Lemma 6.4",
+      "unit": "ch06",
+      "pdfPage": 150,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Remark 6.5",
+      "unit": "ch06",
+      "pdfPage": 150,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Remark 6.6",
+      "unit": "ch06",
+      "pdfPage": 151,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Definition 6.7",
+      "unit": "ch06",
+      "pdfPage": 151,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Lemma 6.8",
+      "unit": "ch06",
+      "pdfPage": 151,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Definition 6.9",
+      "unit": "ch06",
+      "pdfPage": 152,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Lemma 6.10",
+      "unit": "ch06",
+      "pdfPage": 152,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Definition 6.11",
+      "unit": "ch06",
+      "pdfPage": 152,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Lemma 6.12",
+      "unit": "ch06",
+      "pdfPage": 153,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Proposition 6.13",
+      "unit": "ch06",
+      "pdfPage": 153,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Lemma 6.14",
+      "unit": "ch06",
+      "pdfPage": 153,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Remark 6.15",
+      "unit": "ch06",
+      "pdfPage": 154,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Corollary 6.16",
+      "unit": "ch06",
+      "pdfPage": 154,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "L-length and L-geodesics"
+    },
+    {
+      "label": "Definition 6.17",
+      "unit": "ch06",
+      "pdfPage": 156,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "The L-exponential map and its first-order properties"
+    },
+    {
+      "label": "Lemma 6.18",
+      "unit": "ch06",
+      "pdfPage": 156,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "The L-exponential map and its first-order properties"
+    },
+    {
+      "label": "Lemma 6.19",
+      "unit": "ch06",
+      "pdfPage": 157,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "The L-exponential map and its first-order properties"
+    },
+    {
+      "label": "Claim 6.20",
+      "unit": "ch06",
+      "pdfPage": 157,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "The L-exponential map and its first-order properties"
+    },
+    {
+      "label": "Corollary 6.21",
+      "unit": "ch06",
+      "pdfPage": 157,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "The L-exponential map and its first-order properties"
+    },
+    {
+      "label": "Lemma 6.22",
+      "unit": "ch06",
+      "pdfPage": 158,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "The L-exponential map and its first-order properties"
+    },
+    {
+      "label": "Lemma 6.23",
+      "unit": "ch06",
+      "pdfPage": 158,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "The L-exponential map and its first-order properties"
+    },
+    {
+      "label": "Remark 6.24",
+      "unit": "ch06",
+      "pdfPage": 159,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Minimizing L-geodesics and the injectivity domain"
+    },
+    {
+      "label": "Definition 6.25",
+      "unit": "ch06",
+      "pdfPage": 159,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Minimizing L-geodesics and the injectivity domain"
+    },
+    {
+      "label": "Definition 6.26",
+      "unit": "ch06",
+      "pdfPage": 160,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Minimizing L-geodesics and the injectivity domain"
+    },
+    {
+      "label": "Definition 6.27",
+      "unit": "ch06",
+      "pdfPage": 160,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Minimizing L-geodesics and the injectivity domain"
+    },
+    {
+      "label": "Proposition 6.28",
+      "unit": "ch06",
+      "pdfPage": 160,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Minimizing L-geodesics and the injectivity domain"
+    },
+    {
+      "label": "Corollary 6.29",
+      "unit": "ch06",
+      "pdfPage": 161,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Minimizing L-geodesics and the injectivity domain"
+    },
+    {
+      "label": "Proposition 6.30",
+      "unit": "ch06",
+      "pdfPage": 161,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Minimizing L-geodesics and the injectivity domain"
+    },
+    {
+      "label": "Proposition 6.31",
+      "unit": "ch06",
+      "pdfPage": 162,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Lemma 6.32",
+      "unit": "ch06",
+      "pdfPage": 162,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Proposition 6.33",
+      "unit": "ch06",
+      "pdfPage": 163,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Claim 6.34",
+      "unit": "ch06",
+      "pdfPage": 163,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Definition 6.35",
+      "unit": "ch06",
+      "pdfPage": 165,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Lemma 6.36",
+      "unit": "ch06",
+      "pdfPage": 165,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Proposition 6.37",
+      "unit": "ch06",
+      "pdfPage": 166,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Remark 6.38",
+      "unit": "ch06",
+      "pdfPage": 166,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Lemma 6.39",
+      "unit": "ch06",
+      "pdfPage": 166,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Lemma 6.40",
+      "unit": "ch06",
+      "pdfPage": 166,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Lemma 6.41",
+      "unit": "ch06",
+      "pdfPage": 167,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Claim 6.42",
+      "unit": "ch06",
+      "pdfPage": 169,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Proposition 6.43",
+      "unit": "ch06",
+      "pdfPage": 170,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Claim 6.44",
+      "unit": "ch06",
+      "pdfPage": 171,
+      "module": "M08",
+      "method": "section_page_range",
+      "section": "Second-order differential inequalities"
+    },
+    {
+      "label": "Definition 6.45",
+      "unit": "ch06",
+      "pdfPage": 172,
+      "module": "M09",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Definition 6.46",
+      "unit": "ch06",
+      "pdfPage": 173,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced length"
+    },
+    {
+      "label": "Lemma 6.47",
+      "unit": "ch06",
+      "pdfPage": 173,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced length"
+    },
+    {
+      "label": "Lemma 6.48",
+      "unit": "ch06",
+      "pdfPage": 173,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced length"
+    },
+    {
+      "label": "Lemma 6.49",
+      "unit": "ch06",
+      "pdfPage": 174,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced length"
+    },
+    {
+      "label": "Theorem 6.50",
+      "unit": "ch06",
+      "pdfPage": 174,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced length"
+    },
+    {
+      "label": "Corollary 6.51",
+      "unit": "ch06",
+      "pdfPage": 175,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced length"
+    },
+    {
+      "label": "Definition 6.52",
+      "unit": "ch06",
+      "pdfPage": 175,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced length"
+    },
+    {
+      "label": "Lemma 6.53",
+      "unit": "ch06",
+      "pdfPage": 175,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced length"
+    },
+    {
+      "label": "Corollary 6.54",
+      "unit": "ch06",
+      "pdfPage": 176,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Definition 6.55",
+      "unit": "ch06",
+      "pdfPage": 176,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Proposition 6.56",
+      "unit": "ch06",
+      "pdfPage": 176,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Corollary 6.57",
+      "unit": "ch06",
+      "pdfPage": 176,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Definition 6.58",
+      "unit": "ch06",
+      "pdfPage": 177,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Proposition 6.59",
+      "unit": "ch06",
+      "pdfPage": 177,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Lemma 6.60",
+      "unit": "ch06",
+      "pdfPage": 178,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Corollary 6.61",
+      "unit": "ch06",
+      "pdfPage": 179,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Lemma 6.62",
+      "unit": "ch06",
+      "pdfPage": 179,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Claim 6.63",
+      "unit": "ch06",
+      "pdfPage": 180,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Claim 6.64",
+      "unit": "ch06",
+      "pdfPage": 180,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Claim 6.65",
+      "unit": "ch06",
+      "pdfPage": 181,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Claim 6.66",
+      "unit": "ch06",
+      "pdfPage": 181,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Corollary 6.67",
+      "unit": "ch06",
+      "pdfPage": 182,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Claim 6.68",
+      "unit": "ch06",
+      "pdfPage": 182,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Local Lipschitz estimates"
+    },
+    {
+      "label": "Claim 6.69",
+      "unit": "ch06",
+      "pdfPage": 183,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Definition 6.70",
+      "unit": "ch06",
+      "pdfPage": 183,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Lemma 6.71",
+      "unit": "ch06",
+      "pdfPage": 184,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Lemma 6.72",
+      "unit": "ch06",
+      "pdfPage": 184,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Remark 6.73",
+      "unit": "ch06",
+      "pdfPage": 184,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Corollary 6.74",
+      "unit": "ch06",
+      "pdfPage": 185,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Lemma 6.75",
+      "unit": "ch06",
+      "pdfPage": 185,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Example 6.76",
+      "unit": "ch06",
+      "pdfPage": 185,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Claim 6.77",
+      "unit": "ch06",
+      "pdfPage": 186,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Proposition 6.78",
+      "unit": "ch06",
+      "pdfPage": 186,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Corollary 6.79",
+      "unit": "ch06",
+      "pdfPage": 187,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Theorem 6.80",
+      "unit": "ch06",
+      "pdfPage": 188,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Proposition 6.81",
+      "unit": "ch06",
+      "pdfPage": 188,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Corollary 6.82",
+      "unit": "ch06",
+      "pdfPage": 189,
+      "module": "M09",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Definition 7.1",
+      "unit": "ch07",
+      "pdfPage": 192,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "The functions Lx and lx"
+    },
+    {
+      "label": "Lemma 7.2",
+      "unit": "ch07",
+      "pdfPage": 193,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "The functions Lx and lx"
+    },
+    {
+      "label": "Lemma 7.3",
+      "unit": "ch07",
+      "pdfPage": 193,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "The functions Lx and lx"
+    },
+    {
+      "label": "Definition 7.4",
+      "unit": "ch07",
+      "pdfPage": 194,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "The functions Lx and lx"
+    },
+    {
+      "label": "Proposition 7.5",
+      "unit": "ch07",
+      "pdfPage": 194,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "The functions Lx and lx"
+    },
+    {
+      "label": "Corollary 7.6",
+      "unit": "ch07",
+      "pdfPage": 195,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Definition 7.7",
+      "unit": "ch07",
+      "pdfPage": 195,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Proposition 7.8",
+      "unit": "ch07",
+      "pdfPage": 195,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Remark 7.9",
+      "unit": "ch07",
+      "pdfPage": 196,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Theorem 7.10",
+      "unit": "ch07",
+      "pdfPage": 197,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Claim 7.11",
+      "unit": "ch07",
+      "pdfPage": 197,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Corollary 7.12",
+      "unit": "ch07",
+      "pdfPage": 199,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Theorem 7.13",
+      "unit": "ch07",
+      "pdfPage": 199,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Remark 7.14",
+      "unit": "ch07",
+      "pdfPage": 200,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Lemma 7.15",
+      "unit": "ch07",
+      "pdfPage": 200,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Claim 7.16",
+      "unit": "ch07",
+      "pdfPage": 201,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Claim 7.17",
+      "unit": "ch07",
+      "pdfPage": 202,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Claim 7.18",
+      "unit": "ch07",
+      "pdfPage": 203,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Corollary 7.19",
+      "unit": "ch07",
+      "pdfPage": 203,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Claim 7.20",
+      "unit": "ch07",
+      "pdfPage": 203,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Definition 7.21",
+      "unit": "ch07",
+      "pdfPage": 204,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Claim 7.22",
+      "unit": "ch07",
+      "pdfPage": 204,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Remark 7.23",
+      "unit": "ch07",
+      "pdfPage": 204,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Corollary 7.24",
+      "unit": "ch07",
+      "pdfPage": 205,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "A bound for min l"
+    },
+    {
+      "label": "Lemma 7.25",
+      "unit": "ch07",
+      "pdfPage": 207,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Theorem 7.26",
+      "unit": "ch07",
+      "pdfPage": 208,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Proposition 7.27",
+      "unit": "ch07",
+      "pdfPage": 209,
+      "module": "M10",
+      "method": "section_page_range",
+      "section": "Reduced volume"
+    },
+    {
+      "label": "Theorem 8.1",
+      "unit": "ch08",
+      "pdfPage": 212,
+      "module": "M11",
+      "method": "section_page_range",
+      "section": "A non-collapsing result for generalized Ricci flows"
+    },
+    {
+      "label": "Proposition 8.2",
+      "unit": "ch08",
+      "pdfPage": 213,
+      "module": "M11",
+      "method": "section_page_range",
+      "section": "A non-collapsing result for generalized Ricci flows"
+    },
+    {
+      "label": "Lemma 8.3",
+      "unit": "ch08",
+      "pdfPage": 214,
+      "module": "M11",
+      "method": "section_page_range",
+      "section": "A non-collapsing result for generalized Ricci flows"
+    },
+    {
+      "label": "Corollary 8.4",
+      "unit": "ch08",
+      "pdfPage": 215,
+      "module": "M11",
+      "method": "section_page_range",
+      "section": "A non-collapsing result for generalized Ricci flows"
+    },
+    {
+      "label": "Claim 8.5",
+      "unit": "ch08",
+      "pdfPage": 215,
+      "module": "M11",
+      "method": "section_page_range",
+      "section": "A non-collapsing result for generalized Ricci flows"
+    },
+    {
+      "label": "Claim 8.6",
+      "unit": "ch08",
+      "pdfPage": 216,
+      "module": "M11",
+      "method": "section_page_range",
+      "section": "A non-collapsing result for generalized Ricci flows"
+    },
+    {
+      "label": "Claim 8.7",
+      "unit": "ch08",
+      "pdfPage": 217,
+      "module": "M11",
+      "method": "section_page_range",
+      "section": "A non-collapsing result for generalized Ricci flows"
+    },
+    {
+      "label": "Claim 8.8",
+      "unit": "ch08",
+      "pdfPage": 217,
+      "module": "M11",
+      "method": "section_page_range",
+      "section": "A non-collapsing result for generalized Ricci flows"
+    },
+    {
+      "label": "Lemma 8.9",
+      "unit": "ch08",
+      "pdfPage": 218,
+      "module": "M11",
+      "method": "section_page_range",
+      "section": "A non-collapsing result for generalized Ricci flows"
+    },
+    {
+      "label": "Theorem 8.10",
+      "unit": "ch08",
+      "pdfPage": 219,
+      "module": "M11",
+      "method": "section_page_range",
+      "section": "Application to compact Ricci flows"
+    },
+    {
+      "label": "Definition 9.1",
+      "unit": "ch09",
+      "pdfPage": 223,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Preliminaries"
+    },
+    {
+      "label": "Definition 9.2",
+      "unit": "ch09",
+      "pdfPage": 223,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Preliminaries"
+    },
+    {
+      "label": "Example 9.3",
+      "unit": "ch09",
+      "pdfPage": 223,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Preliminaries"
+    },
+    {
+      "label": "Theorem 9.4",
+      "unit": "ch09",
+      "pdfPage": 223,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Preliminaries"
+    },
+    {
+      "label": "Example 9.5",
+      "unit": "ch09",
+      "pdfPage": 223,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Preliminaries"
+    },
+    {
+      "label": "Example 9.6",
+      "unit": "ch09",
+      "pdfPage": 223,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Preliminaries"
+    },
+    {
+      "label": "Example 9.7",
+      "unit": "ch09",
+      "pdfPage": 224,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Preliminaries"
+    },
+    {
+      "label": "Example 9.8",
+      "unit": "ch09",
+      "pdfPage": 224,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Preliminaries"
+    },
+    {
+      "label": "Proposition 9.9",
+      "unit": "ch09",
+      "pdfPage": 224,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Preliminaries"
+    },
+    {
+      "label": "Corollary 9.10",
+      "unit": "ch09",
+      "pdfPage": 225,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Preliminaries"
+    },
+    {
+      "label": "Theorem 9.11",
+      "unit": "ch09",
+      "pdfPage": 226,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Remark 9.12",
+      "unit": "ch09",
+      "pdfPage": 227,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Claim 9.13",
+      "unit": "ch09",
+      "pdfPage": 228,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.14",
+      "unit": "ch09",
+      "pdfPage": 228,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Claim 9.15",
+      "unit": "ch09",
+      "pdfPage": 229,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.16",
+      "unit": "ch09",
+      "pdfPage": 229,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.17",
+      "unit": "ch09",
+      "pdfPage": 230,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.18",
+      "unit": "ch09",
+      "pdfPage": 231,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Remark 9.19",
+      "unit": "ch09",
+      "pdfPage": 231,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Proposition 9.20",
+      "unit": "ch09",
+      "pdfPage": 231,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Lemma 9.21",
+      "unit": "ch09",
+      "pdfPage": 231,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Claim 9.22",
+      "unit": "ch09",
+      "pdfPage": 233,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Lemma 9.23",
+      "unit": "ch09",
+      "pdfPage": 234,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.24",
+      "unit": "ch09",
+      "pdfPage": 235,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Lemma 9.25",
+      "unit": "ch09",
+      "pdfPage": 235,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.26",
+      "unit": "ch09",
+      "pdfPage": 238,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Claim 9.27",
+      "unit": "ch09",
+      "pdfPage": 238,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.28",
+      "unit": "ch09",
+      "pdfPage": 239,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Claim 9.29",
+      "unit": "ch09",
+      "pdfPage": 239,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.30",
+      "unit": "ch09",
+      "pdfPage": 239,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Claim 9.31",
+      "unit": "ch09",
+      "pdfPage": 240,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Proposition 9.32",
+      "unit": "ch09",
+      "pdfPage": 241,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Lemma 9.33",
+      "unit": "ch09",
+      "pdfPage": 242,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Claim 9.34",
+      "unit": "ch09",
+      "pdfPage": 243,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Claim 9.35",
+      "unit": "ch09",
+      "pdfPage": 244,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Claim 9.36",
+      "unit": "ch09",
+      "pdfPage": 245,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "The asymptotic gradient shrinking soliton for kappa-solutions"
+    },
+    {
+      "label": "Lemma 9.37",
+      "unit": "ch09",
+      "pdfPage": 246,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Splitting results at infinity"
+    },
+    {
+      "label": "Corollary 9.38",
+      "unit": "ch09",
+      "pdfPage": 247,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Splitting results at infinity"
+    },
+    {
+      "label": "Proposition 9.39",
+      "unit": "ch09",
+      "pdfPage": 247,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Splitting results at infinity"
+    },
+    {
+      "label": "Corollary 9.40",
+      "unit": "ch09",
+      "pdfPage": 247,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Splitting results at infinity"
+    },
+    {
+      "label": "Definition 9.41",
+      "unit": "ch09",
+      "pdfPage": 249,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Theorem 9.42",
+      "unit": "ch09",
+      "pdfPage": 249,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Claim 9.43",
+      "unit": "ch09",
+      "pdfPage": 251,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Corollary 9.44",
+      "unit": "ch09",
+      "pdfPage": 251,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Claim 9.45",
+      "unit": "ch09",
+      "pdfPage": 252,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Proposition 9.46",
+      "unit": "ch09",
+      "pdfPage": 252,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Claim 9.47",
+      "unit": "ch09",
+      "pdfPage": 253,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Claim 9.48",
+      "unit": "ch09",
+      "pdfPage": 254,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Corollary 9.49",
+      "unit": "ch09",
+      "pdfPage": 256,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Corollary 9.50",
+      "unit": "ch09",
+      "pdfPage": 256,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Claim 9.51",
+      "unit": "ch09",
+      "pdfPage": 257,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Corollary 9.52",
+      "unit": "ch09",
+      "pdfPage": 259,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Corollary 9.53",
+      "unit": "ch09",
+      "pdfPage": 260,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Corollary 9.54",
+      "unit": "ch09",
+      "pdfPage": 260,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Definition 9.55",
+      "unit": "ch09",
+      "pdfPage": 261,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Proposition 9.56",
+      "unit": "ch09",
+      "pdfPage": 261,
+      "module": "M12",
+      "method": "section_page_range",
+      "section": "Classification of gradient shrinking solitons"
+    },
+    {
+      "label": "Claim 9.57",
+      "unit": "ch09",
+      "pdfPage": 263,
+      "module": "M12",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Proposition 9.58",
+      "unit": "ch09",
+      "pdfPage": 263,
+      "module": "M13",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Theorem 9.59",
+      "unit": "ch09",
+      "pdfPage": 265,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Asymptotic volume"
+    },
+    {
+      "label": "Proposition 9.60",
+      "unit": "ch09",
+      "pdfPage": 265,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Asymptotic volume"
+    },
+    {
+      "label": "Claim 9.61",
+      "unit": "ch09",
+      "pdfPage": 266,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Asymptotic volume"
+    },
+    {
+      "label": "Corollary 9.62",
+      "unit": "ch09",
+      "pdfPage": 267,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Asymptotic volume"
+    },
+    {
+      "label": "Corollary 9.63",
+      "unit": "ch09",
+      "pdfPage": 268,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Compactness of the space of 3-dimensional kappa-solutions"
+    },
+    {
+      "label": "Theorem 9.64",
+      "unit": "ch09",
+      "pdfPage": 268,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Compactness of the space of 3-dimensional kappa-solutions"
+    },
+    {
+      "label": "Lemma 9.65",
+      "unit": "ch09",
+      "pdfPage": 268,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Compactness of the space of 3-dimensional kappa-solutions"
+    },
+    {
+      "label": "Claim 9.66",
+      "unit": "ch09",
+      "pdfPage": 268,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Compactness of the space of 3-dimensional kappa-solutions"
+    },
+    {
+      "label": "Claim 9.67",
+      "unit": "ch09",
+      "pdfPage": 270,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Compactness of the space of 3-dimensional kappa-solutions"
+    },
+    {
+      "label": "Claim 9.68",
+      "unit": "ch09",
+      "pdfPage": 271,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Compactness of the space of 3-dimensional kappa-solutions"
+    },
+    {
+      "label": "Claim 9.69",
+      "unit": "ch09",
+      "pdfPage": 271,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Compactness of the space of 3-dimensional kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.70",
+      "unit": "ch09",
+      "pdfPage": 272,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Compactness of the space of 3-dimensional kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.71",
+      "unit": "ch09",
+      "pdfPage": 272,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Compactness of the space of 3-dimensional kappa-solutions"
+    },
+    {
+      "label": "Definition 9.72",
+      "unit": "ch09",
+      "pdfPage": 273,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Remark 9.73",
+      "unit": "ch09",
+      "pdfPage": 274,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Claim 9.74",
+      "unit": "ch09",
+      "pdfPage": 274,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Definition 9.75",
+      "unit": "ch09",
+      "pdfPage": 274,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Definition 9.76",
+      "unit": "ch09",
+      "pdfPage": 274,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Definition 9.77",
+      "unit": "ch09",
+      "pdfPage": 275,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Definition 9.78",
+      "unit": "ch09",
+      "pdfPage": 275,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Proposition 9.79",
+      "unit": "ch09",
+      "pdfPage": 275,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.80",
+      "unit": "ch09",
+      "pdfPage": 277,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Definition 9.81",
+      "unit": "ch09",
+      "pdfPage": 277,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Definition 9.82",
+      "unit": "ch09",
+      "pdfPage": 279,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Proposition 9.83",
+      "unit": "ch09",
+      "pdfPage": 279,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Lemma 9.84",
+      "unit": "ch09",
+      "pdfPage": 279,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Proposition 9.85",
+      "unit": "ch09",
+      "pdfPage": 280,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Remark 9.86",
+      "unit": "ch09",
+      "pdfPage": 280,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Claim 9.87",
+      "unit": "ch09",
+      "pdfPage": 282,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Corollary 2.20",
+      "unit": "ch09",
+      "pdfPage": 282,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.88",
+      "unit": "ch09",
+      "pdfPage": 282,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Theorem 9.89",
+      "unit": "ch09",
+      "pdfPage": 283,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Claim 9.90",
+      "unit": "ch09",
+      "pdfPage": 284,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Proposition 9.91",
+      "unit": "ch09",
+      "pdfPage": 284,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Remark 9.92",
+      "unit": "ch09",
+      "pdfPage": 285,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Theorem 9.93",
+      "unit": "ch09",
+      "pdfPage": 285,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.94",
+      "unit": "ch09",
+      "pdfPage": 286,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Corollary 9.95",
+      "unit": "ch09",
+      "pdfPage": 286,
+      "module": "M13",
+      "method": "section_page_range",
+      "section": "Qualitative description of kappa-solutions"
+    },
+    {
+      "label": "Definition 10.1",
+      "unit": "ch10",
+      "pdfPage": 288,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "The statement of the theorem"
+    },
+    {
+      "label": "Theorem 10.2",
+      "unit": "ch10",
+      "pdfPage": 288,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "The statement of the theorem"
+    },
+    {
+      "label": "Claim 10.3",
+      "unit": "ch10",
+      "pdfPage": 291,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "The incomplete geometric limit"
+    },
+    {
+      "label": "Claim 10.4",
+      "unit": "ch10",
+      "pdfPage": 292,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "The incomplete geometric limit"
+    },
+    {
+      "label": "Claim 10.5",
+      "unit": "ch10",
+      "pdfPage": 294,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "The incomplete geometric limit"
+    },
+    {
+      "label": "Claim 10.6",
+      "unit": "ch10",
+      "pdfPage": 295,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "The incomplete geometric limit"
+    },
+    {
+      "label": "Proposition 10.7",
+      "unit": "ch10",
+      "pdfPage": 296,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "The incomplete geometric limit"
+    },
+    {
+      "label": "Claim 10.8",
+      "unit": "ch10",
+      "pdfPage": 297,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "The incomplete geometric limit"
+    },
+    {
+      "label": "Claim 10.9",
+      "unit": "ch10",
+      "pdfPage": 297,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "The incomplete geometric limit"
+    },
+    {
+      "label": "Claim 10.10",
+      "unit": "ch10",
+      "pdfPage": 298,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Claim 10.11",
+      "unit": "ch10",
+      "pdfPage": 298,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Proposition 10.12",
+      "unit": "ch10",
+      "pdfPage": 299,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Claim 10.13",
+      "unit": "ch10",
+      "pdfPage": 299,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Claim 10.14",
+      "unit": "ch10",
+      "pdfPage": 300,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Corollary 10.15",
+      "unit": "ch10",
+      "pdfPage": 301,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Lemma 10.16",
+      "unit": "ch10",
+      "pdfPage": 301,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Definition 10.17",
+      "unit": "ch10",
+      "pdfPage": 301,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Lemma 10.18",
+      "unit": "ch10",
+      "pdfPage": 301,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Remark 10.19",
+      "unit": "ch10",
+      "pdfPage": 301,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Definition 10.20",
+      "unit": "ch10",
+      "pdfPage": 301,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Lemma 10.21",
+      "unit": "ch10",
+      "pdfPage": 301,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Lemma 10.22",
+      "unit": "ch10",
+      "pdfPage": 302,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Definition 10.23",
+      "unit": "ch10",
+      "pdfPage": 303,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Proposition 10.24",
+      "unit": "ch10",
+      "pdfPage": 303,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Lemma 10.25",
+      "unit": "ch10",
+      "pdfPage": 303,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Corollary 10.26",
+      "unit": "ch10",
+      "pdfPage": 303,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Lemma 10.27",
+      "unit": "ch10",
+      "pdfPage": 304,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Corollary 10.28",
+      "unit": "ch10",
+      "pdfPage": 304,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Proposition 10.29",
+      "unit": "ch10",
+      "pdfPage": 304,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Cone limits near the end"
+    },
+    {
+      "label": "Remark 10.30",
+      "unit": "ch10",
+      "pdfPage": 306,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Comparison of the two types of limits"
+    },
+    {
+      "label": "Claim 10.31",
+      "unit": "ch10",
+      "pdfPage": 307,
+      "module": "M14",
+      "method": "section_page_range",
+      "section": "Comparison of the two types of limits"
+    },
+    {
+      "label": "Theorem 11.1",
+      "unit": "ch11",
+      "pdfPage": 310,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "A smooth blow-up limit defined for a small time"
+    },
+    {
+      "label": "Lemma 11.2",
+      "unit": "ch11",
+      "pdfPage": 311,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "A smooth blow-up limit defined for a small time"
+    },
+    {
+      "label": "Corollary 11.3",
+      "unit": "ch11",
+      "pdfPage": 312,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "A smooth blow-up limit defined for a small time"
+    },
+    {
+      "label": "Corollary 11.4",
+      "unit": "ch11",
+      "pdfPage": 313,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "A smooth blow-up limit defined for a small time"
+    },
+    {
+      "label": "Claim 11.5",
+      "unit": "ch11",
+      "pdfPage": 313,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "A smooth blow-up limit defined for a small time"
+    },
+    {
+      "label": "Claim 11.6",
+      "unit": "ch11",
+      "pdfPage": 313,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "A smooth blow-up limit defined for a small time"
+    },
+    {
+      "label": "Claim 11.7",
+      "unit": "ch11",
+      "pdfPage": 313,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "A smooth blow-up limit defined for a small time"
+    },
+    {
+      "label": "Theorem 11.8",
+      "unit": "ch11",
+      "pdfPage": 315,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Long-time blow-up limits"
+    },
+    {
+      "label": "Remark 11.9",
+      "unit": "ch11",
+      "pdfPage": 315,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Long-time blow-up limits"
+    },
+    {
+      "label": "Proposition 11.10",
+      "unit": "ch11",
+      "pdfPage": 315,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Long-time blow-up limits"
+    },
+    {
+      "label": "Lemma 11.11",
+      "unit": "ch11",
+      "pdfPage": 316,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Long-time blow-up limits"
+    },
+    {
+      "label": "Claim 11.12",
+      "unit": "ch11",
+      "pdfPage": 316,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Long-time blow-up limits"
+    },
+    {
+      "label": "Lemma 11.13",
+      "unit": "ch11",
+      "pdfPage": 318,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Long-time blow-up limits"
+    },
+    {
+      "label": "Claim 11.14",
+      "unit": "ch11",
+      "pdfPage": 318,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Long-time blow-up limits"
+    },
+    {
+      "label": "Claim 11.15",
+      "unit": "ch11",
+      "pdfPage": 318,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Long-time blow-up limits"
+    },
+    {
+      "label": "Corollary 11.16",
+      "unit": "ch11",
+      "pdfPage": 320,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Long-time blow-up limits"
+    },
+    {
+      "label": "Claim 11.17",
+      "unit": "ch11",
+      "pdfPage": 320,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Long-time blow-up limits"
+    },
+    {
+      "label": "Assumptions 11.18",
+      "unit": "ch11",
+      "pdfPage": 322,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Theorem 11.19",
+      "unit": "ch11",
+      "pdfPage": 322,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Remark 11.20",
+      "unit": "ch11",
+      "pdfPage": 323,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Lemma 11.21",
+      "unit": "ch11",
+      "pdfPage": 323,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Definition 11.22",
+      "unit": "ch11",
+      "pdfPage": 324,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Lemma 11.23",
+      "unit": "ch11",
+      "pdfPage": 324,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Claim 11.24",
+      "unit": "ch11",
+      "pdfPage": 325,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Definition 11.25",
+      "unit": "ch11",
+      "pdfPage": 326,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Definition 11.26",
+      "unit": "ch11",
+      "pdfPage": 326,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Definition 11.27",
+      "unit": "ch11",
+      "pdfPage": 326,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Lemma 11.28",
+      "unit": "ch11",
+      "pdfPage": 326,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Remark 11.29",
+      "unit": "ch11",
+      "pdfPage": 327,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Lemma 11.30",
+      "unit": "ch11",
+      "pdfPage": 327,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Incomplete smooth limits at singular times"
+    },
+    {
+      "label": "Theorem 11.31",
+      "unit": "ch11",
+      "pdfPage": 330,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Existence of strong delta-necks deep in a horn"
+    },
+    {
+      "label": "Claim 11.32",
+      "unit": "ch11",
+      "pdfPage": 330,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Existence of strong delta-necks deep in a horn"
+    },
+    {
+      "label": "Claim 11.33",
+      "unit": "ch11",
+      "pdfPage": 331,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Existence of strong delta-necks deep in a horn"
+    },
+    {
+      "label": "Claim 11.34",
+      "unit": "ch11",
+      "pdfPage": 331,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Existence of strong delta-necks deep in a horn"
+    },
+    {
+      "label": "Claim 11.35",
+      "unit": "ch11",
+      "pdfPage": 332,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Existence of strong delta-necks deep in a horn"
+    },
+    {
+      "label": "Corollary 11.36",
+      "unit": "ch11",
+      "pdfPage": 335,
+      "module": "M15",
+      "method": "section_page_range",
+      "section": "Existence of strong delta-necks deep in a horn"
+    },
+    {
+      "label": "Definition 12.1",
+      "unit": "ch12",
+      "pdfPage": 336,
+      "module": "M16",
+      "method": "section_page_range",
+      "section": "The initial metric"
+    },
+    {
+      "label": "Lemma 12.2",
+      "unit": "ch12",
+      "pdfPage": 336,
+      "module": "M16",
+      "method": "section_page_range",
+      "section": "The initial metric"
+    },
+    {
+      "label": "Lemma 12.3",
+      "unit": "ch12",
+      "pdfPage": 338,
+      "module": "M16",
+      "method": "section_page_range",
+      "section": "Standard Ricci flows: The statement"
+    },
+    {
+      "label": "Definition 12.4",
+      "unit": "ch12",
+      "pdfPage": 338,
+      "module": "M16",
+      "method": "section_page_range",
+      "section": "Standard Ricci flows: The statement"
+    },
+    {
+      "label": "Theorem 12.5",
+      "unit": "ch12",
+      "pdfPage": 339,
+      "module": "M16",
+      "method": "section_page_range",
+      "section": "Existence of a standard flow"
+    },
+    {
+      "label": "Lemma 12.6",
+      "unit": "ch12",
+      "pdfPage": 340,
+      "module": "M16",
+      "method": "section_page_range",
+      "section": "Completeness, positive curvature, and asymptotic behavior"
+    },
+    {
+      "label": "Proposition 12.7",
+      "unit": "ch12",
+      "pdfPage": 342,
+      "module": "M16",
+      "method": "section_page_range",
+      "section": "Completeness, positive curvature, and asymptotic behavior"
+    },
+    {
+      "label": "Corollary 12.8",
+      "unit": "ch12",
+      "pdfPage": 342,
+      "module": "M16",
+      "method": "section_page_range",
+      "section": "Completeness, positive curvature, and asymptotic behavior"
+    },
+    {
+      "label": "Lemma 12.9",
+      "unit": "ch12",
+      "pdfPage": 343,
+      "module": "M17",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Remark 12.10",
+      "unit": "ch12",
+      "pdfPage": 343,
+      "module": "M17",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Claim 12.11",
+      "unit": "ch12",
+      "pdfPage": 344,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Standard solutions are rotationally symmetric"
+    },
+    {
+      "label": "Corollary 12.12",
+      "unit": "ch12",
+      "pdfPage": 347,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Standard solutions are rotationally symmetric"
+    },
+    {
+      "label": "Proposition 12.13",
+      "unit": "ch12",
+      "pdfPage": 347,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Standard solutions are rotationally symmetric"
+    },
+    {
+      "label": "Claim 12.14",
+      "unit": "ch12",
+      "pdfPage": 348,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Standard solutions are rotationally symmetric"
+    },
+    {
+      "label": "Lemma 12.15",
+      "unit": "ch12",
+      "pdfPage": 350,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Uniqueness"
+    },
+    {
+      "label": "Corollary 12.16",
+      "unit": "ch12",
+      "pdfPage": 350,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Uniqueness"
+    },
+    {
+      "label": "Claim 12.17",
+      "unit": "ch12",
+      "pdfPage": 352,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Solution of the harmonic map flow"
+    },
+    {
+      "label": "Lemma 12.18",
+      "unit": "ch12",
+      "pdfPage": 353,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Solution of the harmonic map flow"
+    },
+    {
+      "label": "Corollary 12.19",
+      "unit": "ch12",
+      "pdfPage": 354,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Solution of the harmonic map flow"
+    },
+    {
+      "label": "Claim 12.20",
+      "unit": "ch12",
+      "pdfPage": 354,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Solution of the harmonic map flow"
+    },
+    {
+      "label": "Corollary 12.21",
+      "unit": "ch12",
+      "pdfPage": 354,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Solution of the harmonic map flow"
+    },
+    {
+      "label": "Remark 12.22",
+      "unit": "ch12",
+      "pdfPage": 357,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Solution of the harmonic map flow"
+    },
+    {
+      "label": "Claim 12.23",
+      "unit": "ch12",
+      "pdfPage": 357,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Solution of the harmonic map flow"
+    },
+    {
+      "label": "Proposition 12.24",
+      "unit": "ch12",
+      "pdfPage": 358,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Solution of the harmonic map flow"
+    },
+    {
+      "label": "Proposition 12.25",
+      "unit": "ch12",
+      "pdfPage": 363,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Solution of the harmonic map flow"
+    },
+    {
+      "label": "Proposition 12.26",
+      "unit": "ch12",
+      "pdfPage": 363,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Solution of the harmonic map flow"
+    },
+    {
+      "label": "Corollary 12.27",
+      "unit": "ch12",
+      "pdfPage": 365,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Completion of the proof of uniqueness"
+    },
+    {
+      "label": "Theorem 12.28",
+      "unit": "ch12",
+      "pdfPage": 366,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Completion of the proof of uniqueness"
+    },
+    {
+      "label": "Theorem 12.29",
+      "unit": "ch12",
+      "pdfPage": 367,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Completion of the proof of uniqueness"
+    },
+    {
+      "label": "Claim 12.30",
+      "unit": "ch12",
+      "pdfPage": 367,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Completion of the proof of uniqueness"
+    },
+    {
+      "label": "Proposition 12.31",
+      "unit": "ch12",
+      "pdfPage": 368,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Some corollaries"
+    },
+    {
+      "label": "Theorem 12.32",
+      "unit": "ch12",
+      "pdfPage": 369,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Some corollaries"
+    },
+    {
+      "label": "Remark 12.33",
+      "unit": "ch12",
+      "pdfPage": 369,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Some corollaries"
+    },
+    {
+      "label": "Corollary 12.34",
+      "unit": "ch12",
+      "pdfPage": 370,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Some corollaries"
+    },
+    {
+      "label": "Remark 12.35",
+      "unit": "ch12",
+      "pdfPage": 370,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Some corollaries"
+    },
+    {
+      "label": "Corollary 12.36",
+      "unit": "ch12",
+      "pdfPage": 370,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Some corollaries"
+    },
+    {
+      "label": "Lemma 12.37",
+      "unit": "ch12",
+      "pdfPage": 371,
+      "module": "M17",
+      "method": "section_page_range",
+      "section": "Some corollaries"
+    },
+    {
+      "label": "Claim 13.1",
+      "unit": "ch13",
+      "pdfPage": 375,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Notation and the statement of the result"
+    },
+    {
+      "label": "Theorem 13.2",
+      "unit": "ch13",
+      "pdfPage": 375,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Notation and the statement of the result"
+    },
+    {
+      "label": "Definition 13.3",
+      "unit": "ch13",
+      "pdfPage": 376,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Notation and the statement of the result"
+    },
+    {
+      "label": "Lemma 13.4",
+      "unit": "ch13",
+      "pdfPage": 376,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Notation and the statement of the result"
+    },
+    {
+      "label": "Corollary 13.5",
+      "unit": "ch13",
+      "pdfPage": 379,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Preliminary computations"
+    },
+    {
+      "label": "Corollary 13.6",
+      "unit": "ch13",
+      "pdfPage": 379,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Preliminary computations"
+    },
+    {
+      "label": "Lemma 13.7",
+      "unit": "ch13",
+      "pdfPage": 379,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Preliminary computations"
+    },
+    {
+      "label": "Corollary 13.8",
+      "unit": "ch13",
+      "pdfPage": 380,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Preliminary computations"
+    },
+    {
+      "label": "Lemma 13.9",
+      "unit": "ch13",
+      "pdfPage": 380,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Preliminary computations"
+    },
+    {
+      "label": "Corollary 13.10",
+      "unit": "ch13",
+      "pdfPage": 381,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Preliminary computations"
+    },
+    {
+      "label": "Corollary 13.11",
+      "unit": "ch13",
+      "pdfPage": 381,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Preliminary computations"
+    },
+    {
+      "label": "Corollary 13.12",
+      "unit": "ch13",
+      "pdfPage": 382,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "The proof of Theorem 13.2"
+    },
+    {
+      "label": "Lemma 13.13",
+      "unit": "ch13",
+      "pdfPage": 382,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "The proof of Theorem 13.2"
+    },
+    {
+      "label": "Proposition 13.14",
+      "unit": "ch13",
+      "pdfPage": 383,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "The proof of Theorem 13.2"
+    },
+    {
+      "label": "Lemma 13.15",
+      "unit": "ch13",
+      "pdfPage": 384,
+      "module": "M18",
+      "method": "section_page_range",
+      "section": "Other properties of the result of surgery"
+    },
+    {
+      "label": "Definition 14.1",
+      "unit": "ch14",
+      "pdfPage": 386,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "Surgery space-time"
+    },
+    {
+      "label": "Definition 14.2",
+      "unit": "ch14",
+      "pdfPage": 389,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "Surgery space-time"
+    },
+    {
+      "label": "Definition 14.3",
+      "unit": "ch14",
+      "pdfPage": 390,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "Surgery space-time"
+    },
+    {
+      "label": "Definition 14.4",
+      "unit": "ch14",
+      "pdfPage": 390,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "Surgery space-time"
+    },
+    {
+      "label": "Lemma 14.5",
+      "unit": "ch14",
+      "pdfPage": 390,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "Surgery space-time"
+    },
+    {
+      "label": "Definition 14.6",
+      "unit": "ch14",
+      "pdfPage": 391,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Definition 14.7",
+      "unit": "ch14",
+      "pdfPage": 391,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Definition 14.8",
+      "unit": "ch14",
+      "pdfPage": 392,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Remark 14.9",
+      "unit": "ch14",
+      "pdfPage": 392,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Example 14.10",
+      "unit": "ch14",
+      "pdfPage": 392,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Lemma 14.11",
+      "unit": "ch14",
+      "pdfPage": 392,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Proposition 14.12",
+      "unit": "ch14",
+      "pdfPage": 393,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Definition 14.13",
+      "unit": "ch14",
+      "pdfPage": 394,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Definition 14.14",
+      "unit": "ch14",
+      "pdfPage": 394,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Definition 14.15",
+      "unit": "ch14",
+      "pdfPage": 394,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Remark 14.16",
+      "unit": "ch14",
+      "pdfPage": 394,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Definition 14.17",
+      "unit": "ch14",
+      "pdfPage": 395,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Definition 14.18",
+      "unit": "ch14",
+      "pdfPage": 395,
+      "module": "M19",
+      "method": "section_page_range",
+      "section": "The generalized Ricci flow equation"
+    },
+    {
+      "label": "Claim 15.1",
+      "unit": "ch15",
+      "pdfPage": 396,
+      "module": "M20",
+      "method": "section_page_range",
+      "section": "Gluing together evolving necks"
+    },
+    {
+      "label": "Proposition 15.2",
+      "unit": "ch15",
+      "pdfPage": 396,
+      "module": "M20",
+      "method": "section_page_range",
+      "section": "Gluing together evolving necks"
+    },
+    {
+      "label": "Proposition 15.3",
+      "unit": "ch15",
+      "pdfPage": 400,
+      "module": "M20",
+      "method": "section_page_range",
+      "section": "Topological consequences of Assumptions (1)-(7)"
+    },
+    {
+      "label": "Corollary 15.4",
+      "unit": "ch15",
+      "pdfPage": 401,
+      "module": "M20",
+      "method": "section_page_range",
+      "section": "Topological consequences of Assumptions (1)-(7)"
+    },
+    {
+      "label": "Definition 15.5",
+      "unit": "ch15",
+      "pdfPage": 402,
+      "module": "M20",
+      "method": "section_page_range",
+      "section": "Further conditions on surgery"
+    },
+    {
+      "label": "Definition 15.6",
+      "unit": "ch15",
+      "pdfPage": 403,
+      "module": "M20",
+      "method": "section_page_range",
+      "section": "Further conditions on surgery"
+    },
+    {
+      "label": "Definition 15.7",
+      "unit": "ch15",
+      "pdfPage": 403,
+      "module": "M20",
+      "method": "section_page_range",
+      "section": "Further conditions on surgery"
+    },
+    {
+      "label": "Definition 15.8",
+      "unit": "ch15",
+      "pdfPage": 405,
+      "module": "M20",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Theorem 15.9",
+      "unit": "ch15",
+      "pdfPage": 406,
+      "module": "M21",
+      "method": "section_page_range",
+      "section": "Statements about the existence of Ricci flow with surgery"
+    },
+    {
+      "label": "Corollary 15.10",
+      "unit": "ch15",
+      "pdfPage": 406,
+      "module": "M21",
+      "method": "section_page_range",
+      "section": "Statements about the existence of Ricci flow with surgery"
+    },
+    {
+      "label": "Lemma 15.11",
+      "unit": "ch15",
+      "pdfPage": 407,
+      "module": "M21",
+      "method": "section_page_range",
+      "section": "Statements about the existence of Ricci flow with surgery"
+    },
+    {
+      "label": "Proposition 15.12",
+      "unit": "ch15",
+      "pdfPage": 408,
+      "module": "M21",
+      "method": "section_page_range",
+      "section": "Outline of the proof of Theorem 15.9"
+    },
+    {
+      "label": "Remark 15.13",
+      "unit": "ch15",
+      "pdfPage": 408,
+      "module": "M21",
+      "method": "section_page_range",
+      "section": "Outline of the proof of Theorem 15.9"
+    },
+    {
+      "label": "Proposition 16.1",
+      "unit": "ch16",
+      "pdfPage": 410,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "The statement of the non-collapsing result"
+    },
+    {
+      "label": "Remark 16.2",
+      "unit": "ch16",
+      "pdfPage": 411,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Minimizing L-geodesics exist"
+    },
+    {
+      "label": "Proposition 16.3",
+      "unit": "ch16",
+      "pdfPage": 411,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Minimizing L-geodesics exist"
+    },
+    {
+      "label": "Proposition 16.4",
+      "unit": "ch16",
+      "pdfPage": 412,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Evolution of neighborhoods of surgery caps"
+    },
+    {
+      "label": "Proposition 16.5",
+      "unit": "ch16",
+      "pdfPage": 413,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Evolution of neighborhoods of surgery caps"
+    },
+    {
+      "label": "Claim 16.6",
+      "unit": "ch16",
+      "pdfPage": 414,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Evolution of neighborhoods of surgery caps"
+    },
+    {
+      "label": "Corollary 16.7",
+      "unit": "ch16",
+      "pdfPage": 414,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Evolution of neighborhoods of surgery caps"
+    },
+    {
+      "label": "Lemma 16.8",
+      "unit": "ch16",
+      "pdfPage": 415,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Evolution of neighborhoods of surgery caps"
+    },
+    {
+      "label": "Corollary 16.9",
+      "unit": "ch16",
+      "pdfPage": 416,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Evolution of neighborhoods of surgery caps"
+    },
+    {
+      "label": "Claim 16.10",
+      "unit": "ch16",
+      "pdfPage": 417,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Evolution of neighborhoods of surgery caps"
+    },
+    {
+      "label": "Remark 16.11",
+      "unit": "ch16",
+      "pdfPage": 418,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Definition 16.12",
+      "unit": "ch16",
+      "pdfPage": 419,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Proposition 16.13",
+      "unit": "ch16",
+      "pdfPage": 419,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Claim 16.14",
+      "unit": "ch16",
+      "pdfPage": 420,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Lemma 16.15",
+      "unit": "ch16",
+      "pdfPage": 422,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Remark 16.16",
+      "unit": "ch16",
+      "pdfPage": 422,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Claim 16.17",
+      "unit": "ch16",
+      "pdfPage": 423,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Definition 16.18",
+      "unit": "ch16",
+      "pdfPage": 425,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Lemma 16.19",
+      "unit": "ch16",
+      "pdfPage": 426,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Definition 16.20",
+      "unit": "ch16",
+      "pdfPage": 427,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Proposition 16.21",
+      "unit": "ch16",
+      "pdfPage": 427,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Claim 16.22",
+      "unit": "ch16",
+      "pdfPage": 428,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Claim 16.23",
+      "unit": "ch16",
+      "pdfPage": 429,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Corollary 16.24",
+      "unit": "ch16",
+      "pdfPage": 431,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Claim 16.25",
+      "unit": "ch16",
+      "pdfPage": 432,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Lemma 16.26",
+      "unit": "ch16",
+      "pdfPage": 433,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "A length estimate"
+    },
+    {
+      "label": "Claim 16.27",
+      "unit": "ch16",
+      "pdfPage": 434,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Completion of the proof of Proposition 16.1"
+    },
+    {
+      "label": "Claim 16.28",
+      "unit": "ch16",
+      "pdfPage": 435,
+      "module": "M22",
+      "method": "section_page_range",
+      "section": "Completion of the proof of Proposition 16.1"
+    },
+    {
+      "label": "Proposition 17.1",
+      "unit": "ch17",
+      "pdfPage": 438,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Lemma 17.2",
+      "unit": "ch17",
+      "pdfPage": 438,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Claim 17.3",
+      "unit": "ch17",
+      "pdfPage": 442,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Claim 17.4",
+      "unit": "ch17",
+      "pdfPage": 443,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Remark 17.5",
+      "unit": "ch17",
+      "pdfPage": 444,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Claim 17.6",
+      "unit": "ch17",
+      "pdfPage": 445,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Lemma 17.7",
+      "unit": "ch17",
+      "pdfPage": 446,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Claim 17.8",
+      "unit": "ch17",
+      "pdfPage": 447,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Claim 17.9",
+      "unit": "ch17",
+      "pdfPage": 449,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Claim 17.10",
+      "unit": "ch17",
+      "pdfPage": 449,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Claim 17.11",
+      "unit": "ch17",
+      "pdfPage": 450,
+      "module": "M23",
+      "method": "section_page_range",
+      "section": "Proof of the strong canonical neighborhood assumption"
+    },
+    {
+      "label": "Lemma 17.12",
+      "unit": "ch17",
+      "pdfPage": 453,
+      "module": "M24",
+      "method": "section_page_range",
+      "section": "Surgery times don't accumulate"
+    },
+    {
+      "label": "Theorem 18.1",
+      "unit": "ch18",
+      "pdfPage": 458,
+      "module": "M34",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Definition 18.2",
+      "unit": "ch18",
+      "pdfPage": 462,
+      "module": "M25",
+      "method": "section_page_range",
+      "section": "The result"
+    },
+    {
+      "label": "Lemma 18.3",
+      "unit": "ch18",
+      "pdfPage": 464,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Definition 18.4",
+      "unit": "ch18",
+      "pdfPage": 464,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Lemma 18.5",
+      "unit": "ch18",
+      "pdfPage": 464,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Definition 18.6",
+      "unit": "ch18",
+      "pdfPage": 465,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Proposition 18.7",
+      "unit": "ch18",
+      "pdfPage": 465,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Claim 18.8",
+      "unit": "ch18",
+      "pdfPage": 465,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Proposition 18.9",
+      "unit": "ch18",
+      "pdfPage": 467,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Lemma 18.10",
+      "unit": "ch18",
+      "pdfPage": 467,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Lemma 18.11",
+      "unit": "ch18",
+      "pdfPage": 469,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Claim 18.12",
+      "unit": "ch18",
+      "pdfPage": 469,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Claim 18.13",
+      "unit": "ch18",
+      "pdfPage": 470,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Corollary 18.14",
+      "unit": "ch18",
+      "pdfPage": 471,
+      "module": "M26",
+      "method": "section_page_range",
+      "section": "Disappearance of components with non-trivial pi_2"
+    },
+    {
+      "label": "Remark 18.15",
+      "unit": "ch18",
+      "pdfPage": 472,
+      "module": "M26",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Claim 18.16",
+      "unit": "ch18",
+      "pdfPage": 473,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "Components with non-trivial pi_3"
+    },
+    {
+      "label": "Definition 18.17",
+      "unit": "ch18",
+      "pdfPage": 473,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "Components with non-trivial pi_3"
+    },
+    {
+      "label": "Proposition 18.18",
+      "unit": "ch18",
+      "pdfPage": 474,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "Components with non-trivial pi_3"
+    },
+    {
+      "label": "Claim 18.19",
+      "unit": "ch18",
+      "pdfPage": 474,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "Components with non-trivial pi_3"
+    },
+    {
+      "label": "Claim 18.20",
+      "unit": "ch18",
+      "pdfPage": 474,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "Components with non-trivial pi_3"
+    },
+    {
+      "label": "Claim 18.21",
+      "unit": "ch18",
+      "pdfPage": 475,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "First steps in the proof of Proposition 18.18"
+    },
+    {
+      "label": "Claim 18.22",
+      "unit": "ch18",
+      "pdfPage": 476,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "First steps in the proof of Proposition 18.18"
+    },
+    {
+      "label": "Definition 18.23",
+      "unit": "ch18",
+      "pdfPage": 476,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "First steps in the proof of Proposition 18.18"
+    },
+    {
+      "label": "Proposition 18.24",
+      "unit": "ch18",
+      "pdfPage": 476,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "First steps in the proof of Proposition 18.18"
+    },
+    {
+      "label": "Definition 18.25",
+      "unit": "ch18",
+      "pdfPage": 477,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "First steps in the proof of Proposition 18.18"
+    },
+    {
+      "label": "Claim 18.26",
+      "unit": "ch18",
+      "pdfPage": 477,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "First steps in the proof of Proposition 18.18"
+    },
+    {
+      "label": "Lemma 18.27",
+      "unit": "ch18",
+      "pdfPage": 477,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "First steps in the proof of Proposition 18.18"
+    },
+    {
+      "label": "Corollary 18.28",
+      "unit": "ch18",
+      "pdfPage": 477,
+      "module": "M27",
+      "method": "section_page_range",
+      "section": "First steps in the proof of Proposition 18.18"
+    },
+    {
+      "label": "Claim 19.1",
+      "unit": "ch19",
+      "pdfPage": 480,
+      "module": "M28",
+      "method": "section_page_range",
+      "section": "Curve-shrinking"
+    },
+    {
+      "label": "Lemma 19.2",
+      "unit": "ch19",
+      "pdfPage": 481,
+      "module": "M28",
+      "method": "section_page_range",
+      "section": "Curve-shrinking"
+    },
+    {
+      "label": "Corollary 19.3",
+      "unit": "ch19",
+      "pdfPage": 482,
+      "module": "M28",
+      "method": "section_page_range",
+      "section": "Curve-shrinking"
+    },
+    {
+      "label": "Lemma 19.4",
+      "unit": "ch19",
+      "pdfPage": 482,
+      "module": "M28",
+      "method": "section_page_range",
+      "section": "Curve-shrinking"
+    },
+    {
+      "label": "Claim 19.5",
+      "unit": "ch19",
+      "pdfPage": 483,
+      "module": "M28",
+      "method": "section_page_range",
+      "section": "Curve-shrinking"
+    },
+    {
+      "label": "Lemma 19.6",
+      "unit": "ch19",
+      "pdfPage": 484,
+      "module": "M28",
+      "method": "section_page_range",
+      "section": "Basic estimates for curve-shrinking"
+    },
+    {
+      "label": "Lemma 19.7",
+      "unit": "ch19",
+      "pdfPage": 485,
+      "module": "M28",
+      "method": "section_page_range",
+      "section": "Basic estimates for curve-shrinking"
+    },
+    {
+      "label": "Claim 19.8",
+      "unit": "ch19",
+      "pdfPage": 486,
+      "module": "M28",
+      "method": "section_page_range",
+      "section": "Basic estimates for curve-shrinking"
+    },
+    {
+      "label": "Lemma 19.9",
+      "unit": "ch19",
+      "pdfPage": 487,
+      "module": "M28",
+      "method": "section_page_range",
+      "section": "Basic estimates for curve-shrinking"
+    },
+    {
+      "label": "Corollary 19.10",
+      "unit": "ch19",
+      "pdfPage": 488,
+      "module": "M28",
+      "method": "label_override",
+      "section": null
+    },
+    {
+      "label": "Claim 19.11",
+      "unit": "ch19",
+      "pdfPage": 489,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Ramp solutions in M x S1"
+    },
+    {
+      "label": "Definition 19.12",
+      "unit": "ch19",
+      "pdfPage": 489,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Ramp solutions in M x S1"
+    },
+    {
+      "label": "Corollary 19.13",
+      "unit": "ch19",
+      "pdfPage": 489,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Ramp solutions in M x S1"
+    },
+    {
+      "label": "Lemma 19.14",
+      "unit": "ch19",
+      "pdfPage": 489,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Ramp solutions in M x S1"
+    },
+    {
+      "label": "Lemma 19.15",
+      "unit": "ch19",
+      "pdfPage": 490,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Ramp solutions in M x S1"
+    },
+    {
+      "label": "Corollary 19.16",
+      "unit": "ch19",
+      "pdfPage": 492,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Approximating the original family Gamma"
+    },
+    {
+      "label": "Lemma 19.17",
+      "unit": "ch19",
+      "pdfPage": 492,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Approximating the original family Gamma"
+    },
+    {
+      "label": "Definition 19.18",
+      "unit": "ch19",
+      "pdfPage": 493,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Approximating the original family Gamma"
+    },
+    {
+      "label": "Claim 19.19",
+      "unit": "ch19",
+      "pdfPage": 493,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Approximating the original family Gamma"
+    },
+    {
+      "label": "Claim 19.20",
+      "unit": "ch19",
+      "pdfPage": 493,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Approximating the original family Gamma"
+    },
+    {
+      "label": "Corollary 19.21",
+      "unit": "ch19",
+      "pdfPage": 494,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Approximating the original family Gamma"
+    },
+    {
+      "label": "Claim 19.22",
+      "unit": "ch19",
+      "pdfPage": 495,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "Approximating the original family Gamma"
+    },
+    {
+      "label": "Claim 19.23",
+      "unit": "ch19",
+      "pdfPage": 496,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "The case of a single c in S2"
+    },
+    {
+      "label": "Lemma 19.24",
+      "unit": "ch19",
+      "pdfPage": 498,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "The case of a single c in S2"
+    },
+    {
+      "label": "Lemma 19.25",
+      "unit": "ch19",
+      "pdfPage": 500,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "The case of a single c in S2"
+    },
+    {
+      "label": "Claim 19.26",
+      "unit": "ch19",
+      "pdfPage": 500,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "The case of a single c in S2"
+    },
+    {
+      "label": "Claim 19.27",
+      "unit": "ch19",
+      "pdfPage": 502,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "The case of a single c in S2"
+    },
+    {
+      "label": "Claim 19.28",
+      "unit": "ch19",
+      "pdfPage": 502,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "The case of a single c in S2"
+    },
+    {
+      "label": "Remark 19.29",
+      "unit": "ch19",
+      "pdfPage": 503,
+      "module": "M29",
+      "method": "section_page_range",
+      "section": "The case of a single c in S2"
+    },
+    {
+      "label": "Lemma 19.30",
+      "unit": "ch19",
+      "pdfPage": 505,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "The completion of the proof of Proposition 18.24"
+    },
+    {
+      "label": "Lemma 19.31",
+      "unit": "ch19",
+      "pdfPage": 505,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "The completion of the proof of Proposition 18.24"
+    },
+    {
+      "label": "Claim 19.32",
+      "unit": "ch19",
+      "pdfPage": 506,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "The completion of the proof of Proposition 18.24"
+    },
+    {
+      "label": "Claim 19.33",
+      "unit": "ch19",
+      "pdfPage": 508,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.34",
+      "unit": "ch19",
+      "pdfPage": 509,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Proposition 19.35",
+      "unit": "ch19",
+      "pdfPage": 510,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Remark 19.36",
+      "unit": "ch19",
+      "pdfPage": 511,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.37",
+      "unit": "ch19",
+      "pdfPage": 511,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Lemma 19.38",
+      "unit": "ch19",
+      "pdfPage": 512,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.39",
+      "unit": "ch19",
+      "pdfPage": 513,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.40",
+      "unit": "ch19",
+      "pdfPage": 513,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.41",
+      "unit": "ch19",
+      "pdfPage": 514,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Remark 19.42",
+      "unit": "ch19",
+      "pdfPage": 515,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.43",
+      "unit": "ch19",
+      "pdfPage": 516,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Corollary 19.44",
+      "unit": "ch19",
+      "pdfPage": 516,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Lemma 19.45",
+      "unit": "ch19",
+      "pdfPage": 517,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Lemma 19.46",
+      "unit": "ch19",
+      "pdfPage": 517,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.47",
+      "unit": "ch19",
+      "pdfPage": 518,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.48",
+      "unit": "ch19",
+      "pdfPage": 518,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.49",
+      "unit": "ch19",
+      "pdfPage": 519,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Definition 19.50",
+      "unit": "ch19",
+      "pdfPage": 519,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.51",
+      "unit": "ch19",
+      "pdfPage": 519,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.52",
+      "unit": "ch19",
+      "pdfPage": 519,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Lemma 19.53",
+      "unit": "ch19",
+      "pdfPage": 521,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Lemma 19.54",
+      "unit": "ch19",
+      "pdfPage": 521,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Corollary 19.55",
+      "unit": "ch19",
+      "pdfPage": 522,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Corollary 19.56",
+      "unit": "ch19",
+      "pdfPage": 522,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Claim 19.57",
+      "unit": "ch19",
+      "pdfPage": 523,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of Lemma 19.31: annuli of small area"
+    },
+    {
+      "label": "Lemma 19.58",
+      "unit": "ch19",
+      "pdfPage": 524,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of the first inequality in Lemma 19.24"
+    },
+    {
+      "label": "Claim 19.59",
+      "unit": "ch19",
+      "pdfPage": 525,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of the first inequality in Lemma 19.24"
+    },
+    {
+      "label": "Claim 19.60",
+      "unit": "ch19",
+      "pdfPage": 526,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of the first inequality in Lemma 19.24"
+    },
+    {
+      "label": "Claim 19.61",
+      "unit": "ch19",
+      "pdfPage": 527,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of the first inequality in Lemma 19.24"
+    },
+    {
+      "label": "Corollary 19.62",
+      "unit": "ch19",
+      "pdfPage": 528,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of the first inequality in Lemma 19.24"
+    },
+    {
+      "label": "Corollary 19.63",
+      "unit": "ch19",
+      "pdfPage": 528,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of the first inequality in Lemma 19.24"
+    },
+    {
+      "label": "Claim 19.64",
+      "unit": "ch19",
+      "pdfPage": 530,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of the first inequality in Lemma 19.24"
+    },
+    {
+      "label": "Claim 19.65",
+      "unit": "ch19",
+      "pdfPage": 531,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of the first inequality in Lemma 19.24"
+    },
+    {
+      "label": "Claim 19.66",
+      "unit": "ch19",
+      "pdfPage": 532,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of the first inequality in Lemma 19.24"
+    },
+    {
+      "label": "Claim 19.67",
+      "unit": "ch19",
+      "pdfPage": 537,
+      "module": "M30",
+      "method": "section_page_range",
+      "section": "Proof of the first inequality in Lemma 19.24"
+    }
+  ]
+}

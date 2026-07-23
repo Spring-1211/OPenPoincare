@@ -1,0 +1,143 @@
+{
+  "module": "M01",
+  "module_name": "Smooth and Riemannian structures",
+  "mathlib_commit": "fa97836994f0cf44850c4335da2a1df47b51f38f",
+  "audit_status": "source_verified_not_lean_checked",
+  "audit_method": [
+    "git ls-tree at the pinned commit",
+    "case-sensitive and case-insensitive git grep over Mathlib",
+    "declaration inspection with git show"
+  ],
+  "findings": [
+    {
+      "topic": "smooth manifold, charts, and smooth maps",
+      "status": "available",
+      "references": [
+        {"module": "Mathlib.Geometry.Manifold.ContMDiff.Defs", "declarations": ["ContMDiffWithinAt", "ContMDiffAt", "ContMDiffOn", "ContMDiff"]},
+        {"module": "Mathlib.Geometry.Manifold.ContMDiff.Basic", "declarations": ["ContMDiff.comp", "contMDiff_id", "contMDiff_const"]}
+      ],
+      "verification": "source_verified",
+      "note": "The general smooth-manifold language required before introducing a metric is present."
+    },
+    {
+      "topic": "smooth Riemannian metric on the tangent bundle",
+      "status": "available",
+      "references": [
+        {"module": "Mathlib.Geometry.Manifold.VectorBundle.Riemannian", "declarations": ["IsContMDiffRiemannianBundle", "ContMDiffRiemannianMetric", "ContMDiffRiemannianMetric.toRiemannianMetric"]},
+        {"module": "Mathlib.Geometry.Manifold.Riemannian.Basic", "declarations": ["IsRiemannianManifold"]}
+      ],
+      "verification": "source_verified",
+      "note": "The core metric structure exists, including smoothness of the fiberwise inner product."
+    },
+    {
+      "topic": "abstract covariant derivative",
+      "status": "available",
+      "references": [
+        {"module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Basic", "declarations": ["IsCovariantDerivativeOn", "CovariantDerivative", "ContMDiffCovariantDerivative", "CovariantDerivative.addOneForm", "CovariantDerivative.difference"]}
+      ],
+      "verification": "source_verified",
+      "note": "There is a bundled covariant-derivative interface on vector bundles and smoothness infrastructure."
+    },
+    {
+      "topic": "metric compatibility infrastructure",
+      "status": "foundations_only",
+      "references": [
+        {"module": "Mathlib.Geometry.Manifold.VectorBundle.CovariantDerivative.Metric", "declarations": ["derivMetricTensorAux", "tensorial_derivMetricTensorAux₁", "tensorial_derivMetricTensorAux₂"]}
+      ],
+      "verification": "source_verified",
+      "note": "The derivative of a metric tensor is being developed, but this is not yet a Levi-Civita construction theorem."
+    },
+    {
+      "topic": "Levi-Civita connection existence and uniqueness",
+      "status": "upstream_needed",
+      "references": [],
+      "verification": "source_absence_search",
+      "searched_terms": ["Levi-Civita", "LeviCivita", "Christoffel"],
+      "note": "No matching declaration or source occurrence was found at the pinned commit. This blocks the standard route from a Riemannian metric to curvature and geodesics."
+    },
+    {
+      "topic": "Riemann curvature tensor and sectional curvature",
+      "status": "upstream_needed",
+      "references": [],
+      "verification": "source_absence_search",
+      "searched_terms": ["Riemann curvature", "sectional curvature"],
+      "note": "No Riemannian-manifold curvature API was found. Algebraic tensors elsewhere in mathlib are not a substitute for curvature of a connection."
+    },
+    {
+      "topic": "geodesic equation and geodesic flow",
+      "status": "upstream_needed",
+      "references": [],
+      "verification": "source_absence_search",
+      "searched_terms": ["geodesic"],
+      "note": "Occurrences of geodesic in unrelated quiver and hyperbolic-plane files do not define Riemannian geodesics."
+    },
+    {
+      "topic": "Riemannian exponential map",
+      "status": "upstream_needed",
+      "references": [],
+      "verification": "source_absence_search",
+      "searched_terms": ["expMap", "exponential map"],
+      "note": "No exponential map from a tangent space defined through geodesics was found. Unrelated algebraic expMap declarations were excluded."
+    },
+    {
+      "topic": "Gaussian normal coordinates",
+      "status": "project_local",
+      "references": [],
+      "verification": "source_absence_search",
+      "searched_terms": ["Gaussian normal", "normal coordinates"],
+      "note": "This chapter-level coordinate package is absent and depends on the missing geodesic/exponential-map layer. Some reusable pieces may later be promoted upstream."
+    }
+  ],
+  "statement_alignment": [
+    {"label":"Definition 1.1","status":"available","references":["ContMDiffRiemannianMetric","IsRiemannianManifold"],"reason":"The pinned source contains a smooth fiberwise Riemannian metric structure and tangent-bundle instance."},
+    {"label":"Theorem 1.2","status":"upstream_needed","references":["CovariantDerivative","derivMetricTensorAux"],"reason":"Covariant-derivative and metric-derivative interfaces exist, but no Levi-Civita existence/uniqueness theorem was found."},
+    {"label":"Lemma 1.3","status":"upstream_needed","references":[],"reason":"No manifold Hessian built from a Levi-Civita connection was found."},
+    {"label":"Definition 1.4","status":"upstream_needed","references":[],"reason":"No curvature-of-connection or Riemann-curvature definition was found."},
+    {"label":"Claim 1.5","status":"upstream_needed","references":[],"reason":"Curvature symmetries and Bianchi identities depend on the missing curvature layer."},
+    {"label":"Definition 1.6","status":"upstream_needed","references":[],"reason":"No sectional-curvature API was found."},
+    {"label":"Definition 1.7","status":"upstream_needed","references":[],"reason":"No Riemannian curvature operator on exterior two-vectors was found."},
+    {"label":"Definition 1.8","status":"upstream_needed","references":[],"reason":"No Ricci/scalar contraction of Riemann curvature was found."},
+    {"label":"Lemma 1.9","status":"upstream_needed","references":[],"reason":"The contracted Bianchi identity requires the missing curvature and covariant-derivative interaction."},
+    {"label":"Lemma 1.10","status":"upstream_needed","references":[],"reason":"No manifold Hessian, connection Laplacian, or Ricci commutator was found."},
+    {"label":"Theorem 1.11","status":"upstream_needed","references":[],"reason":"No Riemannian constant-curvature classification theorem was found."},
+    {"label":"Definition 1.12","status":"upstream_needed","references":[],"reason":"The Einstein predicate depends on a missing Ricci tensor."},
+    {"label":"Example 1.13","status":"upstream_needed","references":[],"reason":"The low-dimensional Einstein-to-space-form result depends on missing curvature contractions and classification."},
+    {"label":"Definition 1.14","status":"project_local","references":[],"reason":"The particular open-cone metric package is absent; it can initially be developed locally over reusable warped-product primitives."},
+    {"label":"Proposition 1.15","status":"project_local","references":[],"reason":"This cone curvature computation is specialized and blocked by the general curvature API."},
+    {"label":"Corollary 1.16","status":"project_local","references":[],"reason":"The cone curvature-eigenvalue formula is specialized to the preceding local computation."},
+    {"label":"Definition 1.17","status":"upstream_needed","references":[],"reason":"No Riemannian geodesic equation/flow was found."},
+    {"label":"Theorem 1.18","status":"upstream_needed","references":[],"reason":"No Hopf-Rinow theorem connecting metric and geodesic completeness was found."},
+    {"label":"Definition 1.19","status":"upstream_needed","references":[],"reason":"No Jacobi-field or conjugate-point API was found."},
+    {"label":"Proposition 1.20","status":"upstream_needed","references":[],"reason":"The result requires the absent second-variation/Jacobi theory."},
+    {"label":"Claim 1.21","status":"upstream_needed","references":[],"reason":"The claim is part of the absent index-form and second-variation theory."},
+    {"label":"Definition 1.22","status":"upstream_needed","references":[],"reason":"No tangent-space Riemannian exponential map was found; unrelated algebraic expMap declarations were excluded."},
+    {"label":"Corollary 1.23","status":"upstream_needed","references":[],"reason":"The local-diffeomorphism result depends on the missing exponential/Jacobi layer."},
+    {"label":"Definition 1.24","status":"upstream_needed","references":[],"reason":"No Riemannian cut-locus definition was found."},
+    {"label":"Proposition 1.25","status":"upstream_needed","references":[],"reason":"No exponential-map/cut-locus diffeomorphism theorem was found."},
+    {"label":"Definition 1.26","status":"upstream_needed","references":[],"reason":"No Riemannian injectivity-radius definition based on exp was found."},
+    {"label":"Lemma 1.27","status":"upstream_needed","references":[],"reason":"No scalar Laplace-Beltrami operator or coordinate formula was found in the manifold/Riemannian source tree."}
+  ],
+  "statement_alignment_summary": {
+    "available": 1,
+    "adaptable": 0,
+    "foundations_only": 0,
+    "upstream_needed": 23,
+    "project_local": 3,
+    "research_frontier": 0,
+    "source_statement_count": 27
+  },
+  "summary": {
+    "available": 3,
+    "adaptable": 0,
+    "foundations_only": 1,
+    "upstream_needed": 4,
+    "project_local": 1,
+    "research_frontier": 0,
+    "assessment": "Core manifold and metric interfaces exist, but the classical Levi-Civita–curvature–geodesic chain required by Morgan–Tian Chapter 1 is not yet present."
+  },
+  "next_checks": [
+    "Elaborate #check statements for all listed available declarations under the pinned Lean toolchain.",
+    "Inspect open mathlib development around CovariantDerivative.Metric before designing a Levi-Civita API.",
+    "Map the 26 M01 numbered statements individually to these topic findings."
+  ]
+}
